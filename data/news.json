@@ -1,6 +1,629 @@
 {
- "generated": "2026-12-04T18:46:33.652632+00:00",
+ "generated": "2026-12-05T02:17:09.114314+00:00",
  "news": [
+  {
+   "id": "e4fca3893a20",
+   "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+   "pubDate": "2026-12-04T23:34:48+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 23:34:48 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+   "description": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "e198dfe0794e",
+   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+   "pubDate": "2026-12-04T22:49:55+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 22:49:55 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+   "description": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "f9db7986dac2",
+   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "pubDate": "2026-12-04T22:03:36+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 22:03:36 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "description": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "dcf104ee1b71",
+   "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+   "pubDate": "2026-12-04T21:42:58+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 21:42:58 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+   "description": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here\u2019s what fund investors should watch.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for US Treasuries (52%) - rate cut expectations or safe-haven flows lift bonds."
+     }
+    ],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - higher"
+   }
+  },
+  {
+   "id": "05fbef9660a7",
+   "title": "Stocks Slide as Technology Concerns and Weak US Payrolls Data Weigh on Sentiment \u2013 US Market Wrap",
+   "pubDate": "2026-12-04T21:28:56+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 21:28:56 +0000",
+   "source": "FinancialJuice",
+   "category": "forex",
+   "categories": [
+    "Daily Dose",
+    "US"
+   ],
+   "link": "https://features.financialjuice.com/2026/12/04/stocks-slide-as-technology-concerns-and-weak-us-payrolls-data-weigh-on-sentiment-us-market-wrap/",
+   "description": "US stocks fell as weaker-than-expected employment data and increased concerns about the artificial-intelligence trade dashed hopes that equities would rally into the end of the year following weeks of volatility. The Nasdaq 100 Index closed down 2.6%, the most in two weeks, while the S&#38;P 500 fell 1.5%. The benchmark 10-year Treasury yield fell to around 5% as traders reduced their bets on further rate hikes, though a hike is still expected next week when the Federal Reserve holds its Decembe",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for S&P 500 (95%) - risk-off or economic concerns weigh on equities."
+     },
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "bearish",
+      "confidence": 76,
+      "explanation": "Bearish for Nasdaq 100 (76%) - risk-off or economic concerns weigh on equities."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bearish",
+      "confidence": 64,
+      "explanation": "Bearish for US Dollar (64%) - dovish Fed or weak US data weakens the dollar."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bearish",
+      "confidence": 64,
+      "explanation": "Bearish for US Treasuries (64%) - rate hike expectations or inflation fears hit bonds."
+     }
+    ],
+    "overall": "bearish",
+    "score": -0.21,
+    "confidence": 95,
+    "summary": "Bearish (95%) - not strong, not expansion, falling, fell, fell"
+   }
+  },
+  {
+   "id": "757d83bf639a",
+   "title": "Bitcoin faces a race against time to prepare for quantum threat",
+   "pubDate": "2026-12-04T21:28:07+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 21:28:07 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+   "description": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "e55f209d87fe",
+   "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+   "pubDate": "2026-12-04T21:24:04+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 21:24:04 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+   "description": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+   "analysis": {
+    "assets": [],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - not concern"
+   }
+  },
+  {
+   "id": "b36e79a320bd",
+   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+   "pubDate": "2026-12-04T21:11:46+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 21:11:46 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+   "description": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bullish",
+      "confidence": 76,
+      "explanation": "Bullish for US Dollar (76%) - hawkish Fed or strong US data supports the dollar."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bullish",
+      "confidence": 76,
+      "explanation": "Bullish for US Treasuries (76%) - rate cut expectations or safe-haven flows lift bonds."
+     }
+    ],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 76,
+    "summary": "Bullish (76%) - not decline, not slides, not lower"
+   }
+  },
+  {
+   "id": "4f62c51b1492",
+   "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+   "pubDate": "2026-12-04T21:05:59+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 21:05:59 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+   "description": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "7163f9898a3e",
+   "title": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
+   "pubDate": "2026-12-04T20:56:35+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 20:56:35 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "News"
+   ],
+   "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
+   "description": "US November non-farm payrolls -6K vs +90K expectedCanada Employment change for November 23.9K vs 20K estimateUS December UMich prelim consumer sentiment 55.7 vs 53.0 expectedChina said to have hacked several US agencies - reportNvidia shares tumble on a report they will delay 10-Q filingMarkets:US 10-year yields down 6 bps to 5.01%WTI crude oil down $1.19 to $83.17Gold up $54 to $3787S&P 500 down 1.5%, Nasdaq down 2.6%Bitcoin down 10.0% CAD leads, AUD lagsThe maket was in a bad mood before US tr",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "GC",
+      "name": "Gold",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Gold - no clear directional bias."
+     },
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+     },
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "bearish",
+      "confidence": 76,
+      "explanation": "Bearish for Nasdaq 100 (76%) - risk-off or economic concerns weigh on equities."
+     },
+     {
+      "symbol": "6C",
+      "name": "Canadian Dollar",
+      "direction": "bearish",
+      "confidence": 88,
+      "explanation": "Bearish for Canadian Dollar (88%) - relative weakness in this currency vs peers."
+     },
+     {
+      "symbol": "6A",
+      "name": "Australian Dollar",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Australian Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for US Dollar (95%) - dovish Fed or weak US data weakens the dollar."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bearish",
+      "confidence": 52,
+      "explanation": "Bearish for Crude Oil (52%) - demand concerns or supply glut pressures crude."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bearish",
+      "confidence": 64,
+      "explanation": "Bearish for US Treasuries (64%) - rate hike expectations or inflation fears hit bonds."
+     }
+    ],
+    "overall": "bearish",
+    "score": -0.48,
+    "confidence": 95,
+    "summary": "Bearish (95%) - falling, fell, decline, tumble, down"
+   }
+  },
+  {
+   "id": "2de392c038dc",
+   "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+   "pubDate": "2026-12-04T20:52:36+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 20:52:36 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+   "analysis": {
+    "assets": [],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 64,
+    "summary": "Bearish (64%) - drops, fears"
+   }
+  },
+  {
+   "id": "dac9542902ad",
+   "title": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
+   "pubDate": "2026-12-04T20:51:32+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 20:51:32 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+   "description": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+   "analysis": {
+    "assets": [],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - up"
+   }
+  },
+  {
+   "id": "15d2b5d45934",
+   "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+   "pubDate": "2026-12-04T20:44:17+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 20:44:17 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+   "description": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "8628cf1983ef",
+   "title": "China said to have hacked several US agencies - report",
+   "pubDate": "2026-12-04T20:30:18+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 20:30:18 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Stocks"
+   ],
+   "link": "https://investinglive.com/stocks/china-said-to-have-hacked-several-us-agencies-report/",
+   "description": "Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, US officials cited by the New York Times said.The official line on the CIA messaging hack was that it was a maintenance event but it was strange that it was leaked at all, and suggests that someone wanted the public to know it was hacked. Now, the NYT is reporting just that and that it was done \"using an advanced artificial intelligence hacking to",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+     }
+    ],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 64,
+    "summary": "Bearish (64%) - not advanced, not up"
+   }
+  },
+  {
+   "id": "c86ad63a8a55",
+   "title": "As bitcoin price falls, investors can get a tax break \u2014 but there are key things to know",
+   "pubDate": "2026-12-04T20:25:04+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 20:25:04 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+   "description": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0.0,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "fdb892df9467",
+   "title": "Warren Buffett said buying his home was one of his best investments\u2014but not because of how much money it made him",
+   "pubDate": "2026-12-04T20:11:40+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 20:11:40 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+   "description": "Buffett could have made more money by investing in stocks instead of buying his home, but he doesn't regret the purchase.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "c6ef2db819af",
+   "title": "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
+   "pubDate": "2026-12-04T19:53:37+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 19:53:37 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+   "description": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "e270a9bc0e7d",
+   "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+   "pubDate": "2026-12-04T19:49:21+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 19:49:21 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+   "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0.0,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "41cbbe53c19e",
+   "title": "Bitcoin cracks $50,000 and then promptly breaks the August 2024 low. What's next",
+   "pubDate": "2026-12-04T19:45:57+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 19:45:57 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Cryptocurrency"
+   ],
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-cracks-50-000-and-then-promptly-breaks-the-august-2024-low/",
+   "description": "The thing about an asset with no underlying value, like cashflows or assets, is that it relies almost strictly on sentiment.When that sentiment goes negative, it can get ugly. We've seen it happen in bitcoin many times before and it means that support levels don't offer much support.Bitcoin fell 12% yesterday on fears of cryptography being undone by AI-led mathematics breakthroughs and normally, you would get some kind of bounce from that. Instead, it's down another 8% today. In terms of levels,",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.11,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "d5e4a4d87ee0",
+   "title": "Potential government shutdown could derail holiday travel",
+   "pubDate": "2026-12-04T19:44:58+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 19:44:58 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+   "description": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+   "analysis": {
+    "assets": [],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 52,
+    "summary": "Bearish (52%) - down"
+   }
+  },
+  {
+   "id": "40f314655c4c",
+   "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+   "pubDate": "2026-12-04T19:28:52+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 19:28:52 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+   "description": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
+     }
+    ],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 52,
+    "summary": "Bearish (52%) - tumbles"
+   }
+  },
+  {
+   "id": "6222ff85169b",
+   "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+   "pubDate": "2026-12-04T19:08:18+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 19:08:18 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+   "description": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee \u2014 and his answers only raised more questions.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "19c729a98710",
+   "title": "Week Ahead: Economic Indicators 7th \u2013 11th December (US)",
+   "pubDate": "2026-12-04T19:03:13+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 19:03:13 +0000",
+   "source": "FinancialJuice",
+   "category": "forex",
+   "categories": [
+    "Daily Dose",
+    "US"
+   ],
+   "link": "https://features.financialjuice.com/2026/12/04/week-ahead-economic-indicators-7th-11th-december-us/",
+   "description": "Monday 7th December No noteworthy economic indicators Tuesday 8th December 08:30 ET US Trade Balance for October The US International Trade Balance, published jointly by the Census Bureau and Bureau of Economic Analysis, measures the difference between the value of US exports and imports of goods and services. Markets focus particularly on the headline trade deficit, export and import growth, and the goods trade balance, which provide insight into domestic demand, international trade flows and t",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for S&P 500 (52%) - risk-on sentiment or positive data supports equity indices."
+     },
+     {
+      "symbol": "6C",
+      "name": "Canadian Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Canadian Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bullish",
+      "confidence": 95,
+      "explanation": "Bullish for US Dollar (95%) - hawkish Fed or strong US data supports the dollar."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for Crude Oil (95%) - demand concerns or supply glut pressures crude."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bullish",
+      "confidence": 95,
+      "explanation": "Bullish for US Treasuries (95%) - rate cut expectations or safe-haven flows lift bonds."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.06,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
   {
    "id": "6faf290a4f81",
    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
@@ -35,6 +658,41 @@
     "score": -1.0,
     "confidence": 52,
     "summary": "Bearish (52%) - down"
+   }
+  },
+  {
+   "id": "a0445b5cd3ac",
+   "title": "S&P 500 down 1.5% but more stocks are up than down",
+   "pubDate": "2026-12-04T18:35:27+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 18:35:27 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Stocks"
+   ],
+   "link": "https://investinglive.com/stocks/s-p-500-down-1-5-but-more-stocks-are-up-than-down/",
+   "description": "Chances are that if you own a stock on the S&P 500 today, it's higher. That's despite a 1.5% drop in the index and it's because the breadth of selling is remarkably narrow with 60% of stocks higher.The pain is heavily focused on semi conductors and AI-buildout names. The biggest losers:Oracle (ORCL) \u221210.0%AMD (AMD) \u22129.1%Broadcom (AVGO) \u22128.7%Nvidia (NVDA) \u22128.2%Coherent (COHR) \u22127.5%Monolithic Power Systems (MPWR) \u22127.3%Vertiv (VRT) \u22127.3%Seagate Technology (STX) \u22127.1%Flex (FLEX) \u22126.9%GE Vernova (GEV",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+     },
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "bearish",
+      "confidence": 64,
+      "explanation": "Bearish for Nasdaq 100 (64%) - risk-off or economic concerns weigh on equities."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.05,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
    }
   },
   {
@@ -1030,6 +1688,56 @@
    }
   },
   {
+   "id": "1f60f4f3ea54",
+   "title": "Morning Juice \u2013 US Session Prep (4th December)",
+   "pubDate": "2026-12-04T13:14:00+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 13:14:00 +0000",
+   "source": "FinancialJuice",
+   "category": "forex",
+   "categories": [
+    "Daily Dose",
+    "US"
+   ],
+   "link": "https://features.financialjuice.com/2026/12/04/morning-juice-us-session-prep-4th-december/",
+   "description": "Sentiment The dollar was on track for its largest weekly gain during a six-week winning streak, while Treasury yields declined as US stock futures slipped. Traders are awaiting the US nonfarm payrolls report. Docket 08:30 ET US Employment Situation for November Nonfarm Payrolls &#8211; Forecast: 90k &#124; Prior: 165k &#124; Range: 210k / 39k Unemployment Rate &#8211; Forecast: 4.1% &#124; Prior: 4.1% &#124; Range: 4.3% / 4% Average Earnings YoY &#8211; Forecast: 3% &#124; Prior: 3.1% &#124; Ran",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+     },
+     {
+      "symbol": "6E",
+      "name": "Euro",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Euro - no clear directional bias."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
+     }
+    ],
+    "overall": "bearish",
+    "score": -0.5,
+    "confidence": 88,
+    "summary": "Bearish (88%) - declined, inflation, inflation"
+   }
+  },
+  {
    "id": "3b08bb3f6521",
    "title": "Locked and loaded for the November edition of non-farm payrolls",
    "pubDate": "2026-12-04T13:12:11+00:00",
@@ -1047,6 +1755,70 @@
     "score": 1.0,
     "confidence": 52,
     "summary": "Bullish (52%) - strong"
+   }
+  },
+  {
+   "id": "d3b661c93ccc",
+   "title": "Stocks Fall & AI Concerns Mount \u2013 Europe Market Wrap",
+   "pubDate": "2026-12-04T12:44:59+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 12:44:59 +0000",
+   "source": "FinancialJuice",
+   "category": "forex",
+   "categories": [
+    "Daily Dose",
+    "EU"
+   ],
+   "link": "https://features.financialjuice.com/2026/12/04/stocks-fall-ai-concerns-mount-europe-market-wrap/",
+   "description": "US stock futures fell after reports that OpenAI was falling short of revenue targets reignited concerns over returns on AI investment. Nasdaq 100 futures slid 1.8%, while S&#38;P 500 contracts fell 0.6%. Anthropic dropped 1.7% in early trading, while Nvidia fell 4% following CEO Jensen Huang&#8217;s final day of congressional testimony. Defensive stocks benefited from a rotation out of tech. Bitcoin fell a further 4.8%, heading for its lowest level since February 2024 amid concerns that quantum ",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "GC",
+      "name": "Gold",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Gold - no clear directional bias."
+     },
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bearish",
+      "confidence": 76,
+      "explanation": "Bearish for S&P 500 (76%) - risk-off or economic concerns weigh on equities."
+     },
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "bearish",
+      "confidence": 52,
+      "explanation": "Bearish for Nasdaq 100 (52%) - risk-off or economic concerns weigh on equities."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for US Dollar (52%) - hawkish Fed or strong US data supports the dollar."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
+     }
+    ],
+    "overall": "bearish",
+    "score": -0.5,
+    "confidence": 95,
+    "summary": "Bearish (95%) - not rise, fall, fall, falling, fell"
    }
   },
   {
@@ -2054,50 +2826,6 @@
    }
   },
   {
-   "id": "464c95bfaac8",
-   "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
-   "pubDate": "2026-12-04T02:48:30+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 02:48:30 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
-   "description": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
-   "analysis": {
-    "assets": [],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 64,
-    "summary": "Bearish (64%) - weak, downgrades"
-   }
-  },
-  {
-   "id": "e02b54105ef3",
-   "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-   "pubDate": "2026-12-04T02:34:00+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 02:34:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-   "description": "Anthropic\u2019s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
    "id": "140fac822bd8",
    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
    "pubDate": "2026-12-04T02:13:48+00:00",
@@ -2116,317 +2844,26 @@
    }
   },
   {
-   "id": "994985642b99",
-   "title": "December seasonals: A lump of coal for the dollar and a Santa rally for the Nikkei?",
-   "pubDate": "2026-12-04T02:02:17+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 02:02:17 GMT",
-   "source": "ForexLive",
+   "id": "d62ec321c645",
+   "title": "Stocks Diverge as Technology Weakness Fuels Gains in Other Sectors \u2013 US Market Wrap",
+   "pubDate": "2026-12-03T21:12:07+00:00",
+   "pubDateDisplay": "Thu, 03 Dec 2026 21:12:07 +0000",
+   "source": "FinancialJuice",
    "category": "forex",
    "categories": [
-    "Education"
+    "Daily Dose",
+    "US"
    ],
-   "link": "https://investinglive.com/education/december-seasonals-a-lump-of-coal-for-the-dollar-and-a-santa-rally-for-the-nikkei/",
-   "description": "Having looked at gold's growing affinity for December earlier this week, there are a couple of other seasonal plays that will be worth keeping on the radar as we head get into the festive month.The first one is that the dollar hasn't traditionally enjoyed this time of the year, having fallen in 13 out of the last 20 Decembers with an average decline of 0.50%. Here's the chart covering the seasonal pattern over the past two decades:At first glance, it may not seem like the worst month for the gre",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "GC",
-      "name": "Gold",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Gold - no clear directional bias."
-     },
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     },
-     {
-      "symbol": "NIY",
-      "name": "Nikkei 225",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for Nikkei 225 (95%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "6J",
-      "name": "Japanese Yen",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for Japanese Yen (52%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for US Dollar (95%) - hawkish Fed or strong US data supports the dollar."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for US Treasuries (52%) - rate hike expectations or inflation fears hit bonds."
-     }
-    ],
-    "overall": "bullish",
-    "score": 0.33,
-    "confidence": 95,
-    "summary": "Bullish (95%) - rising, rally, gain, gains, gains"
-   }
-  },
-  {
-   "id": "905d2ed26c4f",
-   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-   "pubDate": "2026-12-04T01:57:58+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 01:57:58 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-   "description": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "2f60527e8c4f",
-   "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-   "pubDate": "2026-12-04T01:49:17+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 01:49:17 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-   "description": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "19ebec6e4a9b",
-   "title": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "pubDate": "2026-12-04T01:45:00+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 01:45:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-   "description": "\u201cThe paucity of her personal details makes it impossible to stand in judgment.\u201d",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "a4b566e97bd1",
-   "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
-   "pubDate": "2026-12-04T01:30:00+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 01:30:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "description": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "c08ac7e3c5c4",
-   "title": "PBOC sets yuan fixing at 6.7050 but the line in the sand remains",
-   "pubDate": "2026-12-04T01:26:32+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 01:26:32 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Forex"
-   ],
-   "link": "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7050-but-the-line-in-the-sand-remains/",
-   "description": "Another day, another marginally stronger yuan fixing by the PBOC. China's central bank set the yuan mid-point at 6.7050 per dollar today, marking its strongest fixing since 11 July 2022. That compares with the 6.7052 fixing yesterday.The market estimate though coming into the fixing was for 6.6575 per dollar. So, that still speaks to how Beijing is trying to play it cool as the yuan fixings this week have been weaker than estimated.For those unfamiliar, the daily fixing serves as the reference r",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for US Dollar (52%) - dovish Fed or weak US data weakens the dollar."
-     }
-    ],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 52,
-    "summary": "Bearish (52%) - lower"
-   }
-  },
-  {
-   "id": "f4a5097a58b9",
-   "title": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019",
-   "pubDate": "2026-12-04T00:38:44+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 00:38:44 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-   "description": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
-   "analysis": {
-    "assets": [],
-    "overall": "bullish",
-    "score": 1.0,
-    "confidence": 52,
-    "summary": "Bullish (52%) - not sell"
-   }
-  },
-  {
-   "id": "7ce1cc183952",
-   "title": "Asia stock market open: Stocks push higher but US jobs report looms large",
-   "pubDate": "2026-12-04T00:35:50+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 00:35:50 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Stocks"
-   ],
-   "link": "https://investinglive.com/stocks/asia-stock-market-open-stocks-push-higher-but-us-jobs-report-looms-large/",
-   "description": "Nikkei +0.4%KOSPI +1.7%ASX 200 +0.6%S&P 500 futures -0.2%Asian stocks are looking to round off the week on a more positive note, with South Korean equities once again leading gains in the region.That follows a mixed showing on Wall Street yesterday, although tech shares are finding some footing after a bit of a wobble in the middle stages of the week. The Nasdaq gained 0.3% and the S&P 500 edged up by 0.1%, while the Dow fell by 0.2%.The resilience in tech shares is worth noting, especially when",
+   "link": "https://features.financialjuice.com/2026/12/03/stocks-diverge-as-technology-weakness-fuels-gains-in-other-sectors-us-market-wrap-2/",
+   "description": "Volatility swept through Wall Street as Nvidia shares swung sharply, while warnings that quantum computing could threaten internet security triggered a selloff in cryptocurrencies. Those concerns left the S&#38;P 500 little changed at the close despite recovering from session lows. The chipmaker at the center of the AI boom faced renewed pressure as CEO Jensen Huang returned to Capitol Hill. Bitcoin sank to a two-year low after calls from US officials and technology companies to strengthen cyber",
    "analysis": {
     "assets": [
      {
       "symbol": "ES",
       "name": "S&P 500",
-      "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for S&P 500 (76%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for Nasdaq 100 (52%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "NIY",
-      "name": "Nikkei 225",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nikkei 225 - no clear directional bias."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for US Dollar (95%) - hawkish Fed or strong US data supports the dollar."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bearish",
-      "confidence": 76,
-      "explanation": "Bearish for US Treasuries (76%) - rate hike expectations or inflation fears hit bonds."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.14,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "3fdb28936378",
-   "title": "Nvidia\u2019s Jensen Huang is under fire and AI volatility is rising. Here\u2019s how exposed the S&P 500 really is.",
-   "pubDate": "2026-12-04T00:17:00+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 00:17:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-   "description": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
-     }
-    ],
-    "overall": "bullish",
-    "score": 1.0,
-    "confidence": 52,
-    "summary": "Bullish (52%) - rising"
-   }
-  },
-  {
-   "id": "d0197ea7b045",
-   "title": "Will the US dollar have much to smile about in 2027?",
-   "pubDate": "2026-12-04T00:06:20+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 00:06:20 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Forex"
-   ],
-   "link": "https://investinglive.com/forex/will-the-us-dollar-have-much-to-smile-about-in-2027/",
-   "description": "Not to jinx it before the US jobs report and the Fed next week, but the dollar seems to be having a rather good time heading into the final stretch of the year. Putting aside the more immediate risks and looking out to next year, it's worth asking could the very same drivers that have made the greenback more appealing again in the latter stages of 2026 turn against it in 2027?Credit Agricole certainly thinks so, adopting a bearish bias on the dollar for 2027 and targeting EUR/USD at 1.17 by the ",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "6E",
-      "name": "Euro",
       "direction": "bearish",
       "confidence": 52,
-      "explanation": "Bearish for Euro (52%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for US Dollar (95%) - dovish Fed or weak US data weakens the dollar."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bearish",
-      "confidence": 76,
-      "explanation": "Bearish for US Treasuries (76%) - rate hike expectations or inflation fears hit bonds."
+      "explanation": "Bearish for S&P 500 (52%) - risk-off or economic concerns weigh on equities."
      }
     ],
     "overall": "neutral",
@@ -2436,193 +2873,167 @@
    }
   },
   {
-   "id": "e5a46448fda0",
-   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-   "pubDate": "2026-12-03T23:47:56+00:00",
-   "pubDateDisplay": "Thu, 03 Dec 2026 23:47:56 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-   "description": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic\u2019s research has added urgency to post-quantum migration",
+   "id": "189d8b39002e",
+   "title": "Morning Juice \u2013 US Session Prep (3rd December)",
+   "pubDate": "2026-12-03T12:44:06+00:00",
+   "pubDateDisplay": "Thu, 03 Dec 2026 12:44:06 +0000",
+   "source": "FinancialJuice",
+   "category": "forex",
+   "categories": [
+    "Daily Dose",
+    "US"
+   ],
+   "link": "https://features.financialjuice.com/2026/12/03/morning-juice-us-session-prep-3rd-december-2/",
+   "description": "Sentiment US Stocks struggled for direction as traders turned cautious ahead of another day of congressional testimony by Nvidia Corp.\u2019s Jensen Huang and a batch of economic data that will help shape the outlook for interest rates. Japan\u2019s ability to defend the yen is coming under scrutiny as the currency slides deeper past 160 per dollar, with broad-based strength in the greenback and limited opportunity to burn speculative traders. Nvidia Corp. General Counsel Tim Teter\u2019s testimony to House co",
    "analysis": {
-    "assets": [],
-    "overall": "bullish",
-    "score": 1.0,
-    "confidence": 52,
-    "summary": "Bullish (52%) - rising"
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+     },
+     {
+      "symbol": "6J",
+      "name": "Japanese Yen",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Japanese Yen - no clear directional bias."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.0,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
    }
   },
   {
-   "id": "a89ac28d34e0",
-   "title": "There's only one game in town for markets today",
-   "pubDate": "2026-12-03T23:47:34+00:00",
-   "pubDateDisplay": "Thu, 03 Dec 2026 23:47:34 GMT",
-   "source": "ForexLive",
+   "id": "55835d120a43",
+   "title": "Morning Juice \u2013 Europe Session Prep",
+   "pubDate": "2026-12-03T12:42:19+00:00",
+   "pubDateDisplay": "Thu, 03 Dec 2026 12:42:19 +0000",
+   "source": "FinancialJuice",
    "category": "forex",
    "categories": [
-    "News"
+    "Daily Dose",
+    "EU"
    ],
-   "link": "https://investinglive.com/news/there-s-only-one-game-in-town-for-markets-today/",
-   "description": "Well, there's only one game in town for markets today. And with the Fed meeting coming up next week, the stakes are a little higher than usual for the US non-farm payrolls data. Here's a look at the expectations for the November report, due at 1330 GMT:Non-farm payrolls +90k (Prior +165k)Unemployment rate 4.1% (Prior 4.1%)Average hourly earnings +0.3% m/m (Prior +0.4%)Average hourly earnings +3.0% y/y (Prior +3.1%)So, what have we learnt from the US labour market data this week?JOLTS job opening",
+   "link": "https://features.financialjuice.com/2026/12/03/morning-juice-europe-session-prep-701/",
+   "description": "Good Morning Traders. It is Thursday the 3rd of December. Here is what to look out for today. Sentiment Oil held a two-day gain on concerns over an escalation in clashes between the US and Iran over the Strait of Hormuz tensions The yen\u2019s slide past 160 per dollar is testing Japanese authorities\u2019 tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week\u2019s Federal Reserve decision. Nvidia General Counsel Tim Teter\u2019s testimony to House committee ",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "6E",
+      "name": "Euro",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Euro - no clear directional bias."
+     },
+     {
+      "symbol": "6J",
+      "name": "Japanese Yen",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for Japanese Yen (95%) - relative weakness in this currency vs peers."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bearish",
+      "confidence": 88,
+      "explanation": "Bearish for US Dollar (88%) - dovish Fed or weak US data weakens the dollar."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bearish",
+      "confidence": 88,
+      "explanation": "Bearish for Crude Oil (88%) - demand concerns or supply glut pressures crude."
+     }
+    ],
+    "overall": "bearish",
+    "score": -0.5,
+    "confidence": 95,
+    "summary": "Bearish (95%) - slide, weakness, concerns, concerns, inflation"
+   }
+  },
+  {
+   "id": "30afe0459c77",
+   "title": "Stocks Fall & Bitcoin Plunges \u2013 Europe Market Wrap",
+   "pubDate": "2026-12-03T12:15:33+00:00",
+   "pubDateDisplay": "Thu, 03 Dec 2026 12:15:33 +0000",
+   "source": "FinancialJuice",
+   "category": "forex",
+   "categories": [
+    "Daily Dose",
+    "EU"
+   ],
+   "link": "https://features.financialjuice.com/2026/12/03/stocks-fall-bitcoin-plunges-europe-market-wrap/",
+   "description": "US stock futures fell as a sharp selloff in Bitcoin prompted traders to retreat from risk assets. S&#38;P 500 futures declined 0.7%, while Nasdaq 100 contracts fell 0.8%. Bitcoin sank 11% amid growing concerns over the potential impact of AI on the security of cryptocurrencies. Bitcoin briefly dropped below $52,300, its lowest level since August 2024, while Ether fell more than 9% and smaller cryptocurrencies also declined. More than $1 billion in bullish crypto positions were liquidated within ",
    "analysis": {
     "assets": [
      {
       "symbol": "GC",
       "name": "Gold",
       "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for Gold (76%) - safe-haven demand or dollar weakness typically lifts precious metals."
+      "confidence": 52,
+      "explanation": "Bullish for Gold (52%) - safe-haven demand or dollar weakness typically lifts precious metals."
      },
      {
       "symbol": "ES",
       "name": "S&P 500",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+      "direction": "bearish",
+      "confidence": 88,
+      "explanation": "Bearish for S&P 500 (88%) - risk-off or economic concerns weigh on equities."
      },
      {
       "symbol": "NQ",
       "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+      "direction": "bearish",
+      "confidence": 52,
+      "explanation": "Bearish for Nasdaq 100 (52%) - risk-off or economic concerns weigh on equities."
+     },
+     {
+      "symbol": "6J",
+      "name": "Japanese Yen",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for Japanese Yen (52%) - relative strength in this currency vs peers."
      },
      {
       "symbol": "USD",
       "name": "US Dollar",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for US Dollar (95%) - dovish Fed or weak US data weakens the dollar."
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for US Dollar (52%) - hawkish Fed or strong US data supports the dollar."
      },
      {
       "symbol": "BONDS",
       "name": "US Treasuries",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for US Treasuries (52%) - rate cut expectations or safe-haven flows lift bonds."
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
      }
     ],
     "overall": "bearish",
-    "score": -0.29,
+    "score": -0.7,
     "confidence": 95,
-    "summary": "Bearish (95%) - not jump, not strong, not up, not up, not higher"
-   }
-  },
-  {
-   "id": "1918f6a07973",
-   "title": "Tesla\u2019s annual meeting covers everything under the sun \u2014 except what investors care about most",
-   "pubDate": "2026-12-03T23:23:00+00:00",
-   "pubDateDisplay": "Thu, 03 Dec 2026 23:23:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-   "description": "Elon Musk discusses robot hands, \u201cmagic cats\u201d and the Cybercab, but the company doesn\u2019t share much new detail on SpaceX merger prospects.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "51698d9ca7c3",
-   "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-   "pubDate": "2026-12-03T23:15:00+00:00",
-   "pubDateDisplay": "Thu, 03 Dec 2026 23:15:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "description": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "62e334993c32",
-   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-   "pubDate": "2026-12-03T23:12:17+00:00",
-   "pubDateDisplay": "Thu, 03 Dec 2026 23:12:17 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
-   "description": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "832b01593f8c",
-   "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-   "pubDate": "2026-12-03T23:00:00+00:00",
-   "pubDateDisplay": "Thu, 03 Dec 2026 23:00:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "description": "\u201cSince I didn\u2019t spend any real money on the flights, he said I should split the rest of the trip\u2019s costs with him 50/50.\u201d",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "300fceae2fd3",
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "pubDate": "2026-12-03T22:50:01+00:00",
-   "pubDateDisplay": "Thu, 03 Dec 2026 22:50:01 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "description": "Trump said the pair discussed the economy and the labor market.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "69a9a9f67d68",
-   "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
-   "pubDate": "2026-12-03T22:08:09+00:00",
-   "pubDateDisplay": "Thu, 03 Dec 2026 22:08:09 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-   "description": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
+    "summary": "Bearish (95%) - fall, fall, fell, fell, fell"
    }
   }
  ]
