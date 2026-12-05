@@ -1,6 +1,268 @@
 {
- "generated": "2026-12-05T02:17:09.114314+00:00",
+ "generated": "2026-12-05T12:59:03.070349+00:00",
  "news": [
+  {
+   "id": "16c0adc60e82",
+   "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+   "pubDate": "2026-12-05T12:55:00+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 12:55:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+   "description": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+   "analysis": {
+    "assets": [],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - not falls"
+   }
+  },
+  {
+   "id": "2049f3e3465e",
+   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+   "pubDate": "2026-12-05T12:30:00+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 12:30:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+   "description": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bearish",
+      "confidence": 52,
+      "explanation": "Bearish for S&P 500 (52%) - risk-off or economic concerns weigh on equities."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bearish",
+      "confidence": 52,
+      "explanation": "Bearish for US Dollar (52%) - dovish Fed or weak US data weakens the dollar."
+     }
+    ],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 64,
+    "summary": "Bearish (64%) - rate hikes, inflation"
+   }
+  },
+  {
+   "id": "7f7d27067d26",
+   "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+   "pubDate": "2026-12-05T12:15:49+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 12:15:49 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+   "description": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "adea905adc15",
+   "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+   "pubDate": "2026-12-05T12:15:00+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 12:15:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "description": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "1bd0e4390172",
+   "title": "Trump names Michael Waltz as White House press secretary",
+   "pubDate": "2026-12-05T12:01:15+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 12:01:15 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+   "description": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "64445d458ac5",
+   "title": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
+   "pubDate": "2026-12-05T12:00:01+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 12:00:01 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+   "description": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "66d6e321ca51",
+   "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
+   "pubDate": "2026-12-05T06:00:01+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 06:00:01 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+   "description": "China\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "fae284ddccee",
+   "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+   "pubDate": "2026-12-05T06:00:01+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 06:00:01 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+   "description": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "26b7ab99aeb7",
+   "title": "Why Nvidia\u2019s CEO says he cut off contact with Alice Huang \u2014 and other takeaways from his House testimony",
+   "pubDate": "2026-12-05T03:07:00+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 03:07:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+   "description": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "212ec99952e4",
+   "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+   "pubDate": "2026-12-05T02:02:00+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 02:02:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+   "description": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "f3bafaf6a9e2",
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "pubDate": "2026-12-05T01:45:00+00:00",
+   "pubDateDisplay": "Sat, 05 Dec 2026 01:45:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "description": "\u201cI\u2019ve read that this strategy is not always as successful as it sounds.\u201d",
+   "analysis": {
+    "assets": [],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 52,
+    "summary": "Bearish (52%) - sell"
+   }
+  },
+  {
+   "id": "6171f9d84102",
+   "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+   "pubDate": "2026-12-04T23:38:00+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 23:38:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+   "description": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for S&P 500 (52%) - risk-on sentiment or positive data supports equity indices."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for Crude Oil (52%) - supply concerns or demand growth lifts crude prices."
+     }
+    ],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - up"
+   }
+  },
   {
    "id": "e4fca3893a20",
    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
@@ -11,6 +273,60 @@
    "categories": [],
    "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
    "description": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "b7168eec03e6",
+   "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+   "pubDate": "2026-12-04T23:30:00+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 23:30:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "description": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "a22c3fc65789",
+   "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols",
+   "pubDate": "2026-12-04T23:08:00+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 23:08:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+   "description": "The company says senior leaders \u201cfailed to set an appropriate tone.\u201d",
+   "analysis": {
+    "assets": [],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 52,
+    "summary": "Bearish (52%) - falls"
+   }
+  },
+  {
+   "id": "9f7052626588",
+   "title": "Here\u2019s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+   "pubDate": "2026-12-04T23:07:00+00:00",
+   "pubDateDisplay": "Fri, 04 Dec 2026 23:07:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+   "description": "Also in Weekend Reads: What\u2019s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
    "analysis": {
     "assets": [],
     "overall": "neutral",
@@ -2618,211 +2934,6 @@
     "score": 0.16,
     "confidence": 95,
     "summary": "Bullish (95%) - rally, rally, strong, up, higher"
-   }
-  },
-  {
-   "id": "cc4345025ba5",
-   "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-   "pubDate": "2026-12-04T04:57:36+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 04:57:36 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-   "description": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for US Dollar (52%) - hawkish Fed or strong US data supports the dollar."
-     }
-    ],
-    "overall": "bullish",
-    "score": 1.0,
-    "confidence": 88,
-    "summary": "Bullish (88%) - rally, bullish, up, up"
-   }
-  },
-  {
-   "id": "913ded197036",
-   "title": "Gold chart of the day: Buyers lose some shine ahead of the US jobs report",
-   "pubDate": "2026-12-04T04:15:47+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 04:15:47 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Commodities"
-   ],
-   "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-lose-some-shine-ahead-of-the-us-jobs-report/",
-   "description": "Well, that didn't take too long. Just when it seemed like gold was poised for a strong breakout, now buyers are being put to the test again already. The precious metal is down 1% to $3,690 today, getting caught up in the souring risk mood in Asia as stocks are also coming under renewed selling pressure.After having finally cleared the resistance region around $3,680-00 yesterday, gold is now slipping back into that very same region this morning. So, that is taking some of the shine off what had ",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "GC",
-      "name": "Gold",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for Gold (95%) - risk-on or dollar strength pressures precious metals."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for US Dollar (76%) - hawkish Fed or strong US data supports the dollar."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for US Treasuries (76%) - rate cut expectations or safe-haven flows lift bonds."
-     }
-    ],
-    "overall": "bullish",
-    "score": 0.23,
-    "confidence": 95,
-    "summary": "Bullish (95%) - bullish, up, up, higher, higher"
-   }
-  },
-  {
-   "id": "bb254aac5512",
-   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-   "pubDate": "2026-12-04T03:51:41+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 03:51:41 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-   "description": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
-   "analysis": {
-    "assets": [],
-    "overall": "bullish",
-    "score": 1.0,
-    "confidence": 52,
-    "summary": "Bullish (52%) - rise"
-   }
-  },
-  {
-   "id": "73658d90927b",
-   "title": "OpenAI revenue concerns add to the jitters in Asia trading",
-   "pubDate": "2026-12-04T03:20:01+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 03:20:01 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Stocks"
-   ],
-   "link": "https://investinglive.com/stocks/openai-revenue-concerns-add-to-the-jitters-in-asia-trading/",
-   "description": "Well, stocks are running into a bit of trouble here in Asia today as tech shares are leading the retreat. The Nikkei and KOSPI has already surrendered early gains while S&P 500 futures are down 0.9% and Nasdaq futures are down 1.6% on the day currently.And this latest report by the Wall Street Journal might not be helping matters.According to people familiar with the matter, OpenAI is falling behind its internal revenue targets in the fourth quarter of the year. Its annualized revenue stood at a",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for Nasdaq 100 (52%) - risk-off or economic concerns weigh on equities."
-     },
-     {
-      "symbol": "NIY",
-      "name": "Nikkei 225",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on Nikkei 225 - no clear directional bias."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -0.45,
-    "confidence": 95,
-    "summary": "Bearish (95%) - falling, retreat, down, down, down"
-   }
-  },
-  {
-   "id": "9f6d6dabac16",
-   "title": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
-   "pubDate": "2026-12-04T02:58:12+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 02:58:12 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "News"
-   ],
-   "link": "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/",
-   "description": "The early optimism in Asian trading hasn't lasted very long today. The Nikkei is now down 0.9% while the KOSPI is down 0.4%, with both indices having turned around sharply from gains at the open earlier.This comes alongside a notable deterioration in the market mood seen in US futures, with tech shares once again bearing the brunt of the selling. S&P 500 futures are now down 0.8% while Nasdaq futures are down 1.6% on the day.The selling is not just limited to equities either. Gold is also being ",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "GC",
-      "name": "Gold",
-      "direction": "bearish",
-      "confidence": 64,
-      "explanation": "Bearish for Gold (64%) - risk-on or dollar strength pressures precious metals."
-     },
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for S&P 500 (52%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for Nasdaq 100 (52%) - risk-off or economic concerns weigh on equities."
-     },
-     {
-      "symbol": "NIY",
-      "name": "Nikkei 225",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for Nikkei 225 (52%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for US Dollar (52%) - hawkish Fed or strong US data supports the dollar."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -0.17,
-    "confidence": 95,
-    "summary": "Bearish (95%) - not optimism, down, down, down, down"
    }
   },
   {
