@@ -1,6 +1,121 @@
 {
- "generated": "2026-12-06T02:59:27.390991+00:00",
+ "generated": "2026-12-06T12:55:52.221484+00:00",
  "news": [
+  {
+   "id": "3871ec233ccb",
+   "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
+   "pubDate": "2026-12-06T12:30:00+00:00",
+   "pubDateDisplay": "Sun, 06 Dec 2026 12:30:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "description": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "09bc206e08e0",
+   "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+   "pubDate": "2026-12-06T12:00:00+00:00",
+   "pubDateDisplay": "Sun, 06 Dec 2026 12:00:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+   "description": "Earnings are due from Adobe and Broadcom this week.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+     }
+    ],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - growth"
+   }
+  },
+  {
+   "id": "07230eec974f",
+   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "pubDate": "2026-12-06T10:24:14+00:00",
+   "pubDateDisplay": "Sun, 06 Dec 2026 10:24:14 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+   "description": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+   "analysis": {
+    "assets": [],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - up"
+   }
+  },
+  {
+   "id": "5b925b86b741",
+   "title": "Bitcoin outlook: BTC crashes towards $40k. Can crypto survive the AI cryptography threat?",
+   "pubDate": "2026-12-06T08:08:23+00:00",
+   "pubDateDisplay": "Sun, 06 Dec 2026 08:08:23 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Cryptocurrency"
+   ],
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-outlook-btc-crashes-towards-40k-can-crypto-survive-the-ai-cryptography-threat/",
+   "description": "Bitcoin plunged toward $40,000 as AI threatens digital security. Is this a crisis of trust or a historic buying opportunity?OpenAI and Anthropic have confirmed discoveries of mathematical weaknesses in existing cryptographic systems. But Bitcoin developers are already accelerating work on potential defenses. Meanwhile, an analysis of five Bitcoin timeframes reveals early signs of selling exhaustion near historical support.December 6, 2026 | investingLiveBitcoin is facing a particularly uncomfort",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "GC",
+      "name": "Gold",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Gold - no clear directional bias."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": -0.04,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "f26b3496c683",
+   "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+   "pubDate": "2026-12-06T06:00:01+00:00",
+   "pubDateDisplay": "Sun, 06 Dec 2026 06:00:01 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+   "description": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers\u2019 hands, even when operations keep running.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0.0,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
   {
    "id": "960b7aeaf398",
    "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
@@ -1595,60 +1710,6 @@
    }
   },
   {
-   "id": "143421717579",
-   "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-   "pubDate": "2026-12-04T18:17:29+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 18:17:29 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-   "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-   "analysis": {
-    "assets": [],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 64,
-    "summary": "Bearish (64%) - drops, fears"
-   }
-  },
-  {
-   "id": "c6b910ed961b",
-   "title": "Where Jim Cramer stands on Nvidia after another brutal week",
-   "pubDate": "2026-12-04T18:09:52+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 18:09:52 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
-   "description": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "22b93f3d32a1",
-   "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-   "pubDate": "2026-12-04T17:53:54+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 17:53:54 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
-   "description": "Wealthy investors have rushed into tax-aware long short portfolios. Competition for assets among rival brokers follows Schwab and Fidelity changes.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
    "id": "1b7e449b4de6",
    "title": "Gold and silver technicals: The price of the two precious metals found buyers at similar technical levels. What next?",
    "pubDate": "2026-12-04T17:50:04+00:00",
@@ -1695,24 +1756,6 @@
     "score": 0.0,
     "confidence": 50,
     "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "980925097e61",
-   "title": "How cryptography guards what matters most: Visualization",
-   "pubDate": "2026-12-04T17:38:35+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 17:38:35 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-   "description": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
-   "analysis": {
-    "assets": [],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 52,
-    "summary": "Bearish (52%) - concerns"
    }
   },
   {
@@ -2611,48 +2654,6 @@
     ],
     "overall": "neutral",
     "score": -0.06,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "ddb180d342b2",
-   "title": "Gold whipsaws as technical breakout triggers rally, but negative fundamentals push it back lower",
-   "pubDate": "2026-12-04T08:03:49+00:00",
-   "pubDateDisplay": "Fri, 04 Dec 2026 08:03:49 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Commodities"
-   ],
-   "link": "https://investinglive.com/commodities/gold-whipsaws-as-technical-breakout-triggers-rally-but-negative-fundamentals-push-it-back-lower/",
-   "description": "Gold extended the recovery into new weekly highs yesterday but eventually gave back all the gains. The rally wasn\u2019t backed by any fundamental reason to begin with, so the probabilities that it wouldn\u2019t have lasted were high. It was likely triggered by the breakout of a key resistance, with stops getting hit and momentum strategies extending the move. The fundamental backdrop hasn\u2019t changed as higher real yields and stronger US dollar continue to be negative drivers for the precious metal. Today,",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "GC",
-      "name": "Gold",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for Gold (95%) - safe-haven demand or dollar weakness typically lifts precious metals."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for US Treasuries (95%) - rate cut expectations or safe-haven flows lift bonds."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.11,
     "confidence": 50,
     "summary": "Neutral / mixed signals"
    }
