@@ -1,6 +1,683 @@
 {
- "generated": "2026-12-18T18:39:37.200897+00:00",
+ "generated": "2026-12-18T23:23:07.096920+00:00",
  "news": [
+  {
+   "id": "6ea73a8c504f",
+   "title": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "pubDate": "2026-12-18T23:14:06+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 23:14:06 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "description": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "f35fbe8a3ce1",
+   "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+   "pubDate": "2026-12-18T23:12:00+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 23:12:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+   "description": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+   "analysis": {
+    "assets": [],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 52,
+    "summary": "Bearish (52%) - not surge"
+   }
+  },
+  {
+   "id": "066c29872ffe",
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "pubDate": "2026-12-18T22:43:03+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 22:43:03 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     }
+    ],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 52,
+    "summary": "Bearish (52%) - fall"
+   }
+  },
+  {
+   "id": "408d2e9e7680",
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "pubDate": "2026-12-18T22:13:40+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 22:13:40 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "description": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     }
+    ],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - soars"
+   }
+  },
+  {
+   "id": "53d3f890a9a5",
+   "title": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
+   "pubDate": "2026-12-18T22:03:53+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 22:03:53 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "News"
+   ],
+   "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/",
+   "description": "Canada October retail sales -1.0% vs -1.5% expectedWilliams says policy needs to be more restrictive as demand becomes the \"new thing\" for inflationUS UMich final December consumer sentiment 56.4 vs 55.7 expectedIf the consumer is struggling, someone forgot to tell Carnival CruiseBMO sees two Fed hikes in 2027 and wonders if bond buyers will get another crack at 5.36%Markets:S&P 500 up 1.4%, Nasdaq up 1.9%WTI crude up 9 cents to $81.60US 10-year yields up 1 bps to 4.98%Gold down $37 to $3657USD ",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "GC",
+      "name": "Gold",
+      "direction": "bearish",
+      "confidence": 88,
+      "explanation": "Bearish for Gold (88%) - risk-on or dollar strength pressures precious metals."
+     },
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bullish",
+      "confidence": 64,
+      "explanation": "Bullish for S&P 500 (64%) - risk-on sentiment or positive data supports equity indices."
+     },
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "bullish",
+      "confidence": 64,
+      "explanation": "Bullish for Nasdaq 100 (64%) - risk-on sentiment or positive data supports equity indices."
+     },
+     {
+      "symbol": "6E",
+      "name": "Euro",
+      "direction": "bearish",
+      "confidence": 88,
+      "explanation": "Bearish for Euro (88%) - relative weakness in this currency vs peers."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bullish",
+      "confidence": 64,
+      "explanation": "Bullish for US Dollar (64%) - hawkish Fed or strong US data supports the dollar."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for Crude Oil (52%) - supply concerns or demand growth lifts crude prices."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for US Treasuries (52%) - rate cut expectations or safe-haven flows lift bonds."
+     }
+    ],
+    "overall": "bullish",
+    "score": 0.4,
+    "confidence": 95,
+    "summary": "Bullish (95%) - rise, rally, gains, climbs, strong"
+   }
+  },
+  {
+   "id": "f1b9c5adbe36",
+   "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
+   "pubDate": "2026-12-18T22:01:00+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 22:01:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "description": "\u201cDemand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,\u201d an analyst says.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "025a2d594af0",
+   "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+   "pubDate": "2026-12-18T21:47:27+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 21:47:27 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "description": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0.0,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "5caca39afd68",
+   "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
+   "pubDate": "2026-12-18T21:47:00+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 21:47:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "description": "Nvidia\u2019s stock performance ranks second-to-last in a major chip index for the year.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "931cb86e28df",
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "pubDate": "2026-12-18T21:38:05+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 21:38:05 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "description": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+   "analysis": {
+    "assets": [],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - advanced"
+   }
+  },
+  {
+   "id": "58295461a11d",
+   "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+   "pubDate": "2026-12-18T21:37:00+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 21:37:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+   "description": "One cannabis ETF finished down by 25% on Friday following the DEA judge\u2019s recommendation.",
+   "analysis": {
+    "assets": [],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 64,
+    "summary": "Bearish (64%) - slide, down"
+   }
+  },
+  {
+   "id": "6c4b8da1345b",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "pubDate": "2026-12-18T21:27:34+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 21:27:34 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "description": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "2b2b903f33e7",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+   "pubDate": "2026-12-18T21:26:06+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 21:26:06 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "description": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     }
+    ],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 52,
+    "summary": "Bearish (52%) - decline"
+   }
+  },
+  {
+   "id": "71a302a295ef",
+   "title": "US stocks extend the rally. Nasdaq leads the way as buying broadens",
+   "pubDate": "2026-12-18T21:20:31+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 21:20:31 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Stocks"
+   ],
+   "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/",
+   "description": "The major US stock indices are closing higher for the third consecutive day, extending the outsized gains from Thursday's trade, when both the Nasdaq Composite and Nasdaq 100 rose by more than 4%.The gains today were once again led by the Nasdaq Composite. However, what was encouraging for the buyers was the breadth of the market. All 11 sectors of the S&P 500 moved higher, with nearly four stocks advancing for every one declining in the index.The rally also came despite some disappointing news ",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bullish",
+      "confidence": 95,
+      "explanation": "Bullish for S&P 500 (95%) - risk-on sentiment or positive data supports equity indices."
+     },
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     },
+     {
+      "symbol": "YM",
+      "name": "Dow Jones",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Dow Jones - no clear directional bias."
+     }
+    ],
+    "overall": "bullish",
+    "score": 0.29,
+    "confidence": 95,
+    "summary": "Bullish (95%) - rising, rose, rally, rally, rally"
+   }
+  },
+  {
+   "id": "16fcfb83e4ab",
+   "title": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk",
+   "pubDate": "2026-12-18T20:47:00+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 20:47:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "description": "You\u2019ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bearish",
+      "confidence": 64,
+      "explanation": "Bearish for S&P 500 (64%) - risk-off or economic concerns weigh on equities."
+     }
+    ],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 64,
+    "summary": "Bearish (64%) - plunge, risk"
+   }
+  },
+  {
+   "id": "789ccf59816f",
+   "title": "USDCAD Technicals: The USDCAD is down for the 2nd day in a row, but only into the close support target",
+   "pubDate": "2026-12-18T20:20:06+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 20:20:06 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Technical Analysis"
+   ],
+   "link": "https://investinglive.com/technical-analysis/usdcad-technicals-the-usdcad-is-down-for-the-2nd-day-in-a-row-but-only-into-the-close-support-target/",
+   "description": "The daily chart: Old resistance is now supportThe USDCAD bottomed for the year in early February. Since then, the price has been trending to the upside with a series of higher highs and higher lows, although there has been plenty of up-and-down volatility along the way.Looking at the daily chart, the most recent leg to the upside started in early December and extended to a new high for the year at 1.44915 in Wednesday's trading.The move higher took the price above a key swing area going back to ",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0.09,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "38a55d939766",
+   "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "pubDate": "2026-12-18T20:06:55+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 20:06:55 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "description": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for Crude Oil (52%) - supply concerns or demand growth lifts crude prices."
+     }
+    ],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - gains"
+   }
+  },
+  {
+   "id": "84b09ec8c3df",
+   "title": "Week Ahead: Economic Indicators 21st \u2013 25th December (US)",
+   "pubDate": "2026-12-18T20:05:32+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 20:05:32 +0000",
+   "source": "FinancialJuice",
+   "category": "forex",
+   "categories": [
+    "Daily Dose",
+    "US"
+   ],
+   "link": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/",
+   "description": "Monday 21st December No noteworthy economic indicators Tuesday 22nd December 10:00 ET US CB Consumer Confidence for December The Consumer Confidence Index, published monthly by The Conference Board, measures how US households assess current business and labor market conditions and their expectations for the next six months. Markets focus on the headline index, the Present Situation and Expectations sub-indices, the labor market differential and consumers&#8217; inflation expectations, which toge",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for US Dollar (95%) - dovish Fed or weak US data weakens the dollar."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bearish",
+      "confidence": 52,
+      "explanation": "Bearish for Crude Oil (52%) - demand concerns or supply glut pressures crude."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for US Treasuries (95%) - rate hike expectations or inflation fears hit bonds."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.04,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "ac44c0459134",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "pubDate": "2026-12-18T19:58:58+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 19:58:58 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "description": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+   "analysis": {
+    "assets": [],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - up"
+   }
+  },
+  {
+   "id": "aa578460cf21",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "pubDate": "2026-12-18T19:54:20+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 19:54:20 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     }
+    ],
+    "overall": "bearish",
+    "score": -0.33,
+    "confidence": 76,
+    "summary": "Bearish (76%) - not up, inflation"
+   }
+  },
+  {
+   "id": "4d4dc1c4a87e",
+   "title": "BMO sees two Fed hikes in 2027 and wonders if bond buyers will get another crack at 5.36%",
+   "pubDate": "2026-12-18T19:34:20+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 19:34:20 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Forex"
+   ],
+   "link": "https://investinglive.com/forex/bmo-sees-two-fed-hikes-in-2027-and-wonders-if-bond-buyers-will-get-another-crack-at-5-36/",
+   "description": "If you're looking for a forecast for 6% US 10-year Treasury yields in 2027, you won't find it at BMO.Ian Lyngen and his team are out with their annual US rates outlook today, titled Aging Bear, and while they're bearish on bonds to start the year, they think we're getting close to the end of the move.They see the Fed hiking in January and March before sitting on its hands well into 2028. That would put the effective Fed funds rate at 4.63%.As for 10s, they wouldn't be surprised to see a retest o",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bullish",
+      "confidence": 88,
+      "explanation": "Bullish for US Treasuries (88%) - rate cut expectations or safe-haven flows lift bonds."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.11,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "16c0890d0b7c",
+   "title": "Another hot IPO is fast-tracked into the Nasdaq 100 \u2014 plus, Micron moves up the AI food chain",
+   "pubDate": "2026-12-18T19:31:31+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 19:31:31 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+   "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "bearish",
+      "confidence": 52,
+      "explanation": "Bearish for Nasdaq 100 (52%) - risk-off or economic concerns weigh on equities."
+     }
+    ],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 52,
+    "summary": "Bearish (52%) - not up"
+   }
+  },
+  {
+   "id": "d281259888fd",
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "pubDate": "2026-12-18T19:25:48+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 19:25:48 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "description": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+   "analysis": {
+    "assets": [],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - boost"
+   }
+  },
+  {
+   "id": "f34afdf6ceda",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "pubDate": "2026-12-18T19:20:57+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 19:20:57 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "description": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+   "analysis": {
+    "assets": [],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - up"
+   }
+  },
+  {
+   "id": "b70a0fc3e0be",
+   "title": "US stocks extend the rally as the S&P 500 climbs another 1.3%",
+   "pubDate": "2026-12-18T18:40:36+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 18:40:36 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Stocks"
+   ],
+   "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-as-the-s-p-500-climbs-another-1-3/",
+   "description": "Yesterday I wrote that the first test of the rebound in equities would come with Micron earnings after the bell.Well, Micron is down 7% today and the Nasdaq is up another 1.4%.I think that tells you quite a bit about this market.The chipmaker beat earnings estimates but warned about headwinds from US export controls, weakness in China and tighter regulations around data centers. A week ago, that might have been enough to sink the entire market.Instead, we're seeing a broadening of the rally foll",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
+     },
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "bullish",
+      "confidence": 76,
+      "explanation": "Bullish for Nasdaq 100 (76%) - risk-on sentiment or positive data supports equity indices."
+     },
+     {
+      "symbol": "YM",
+      "name": "Dow Jones",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Dow Jones - no clear directional bias."
+     }
+    ],
+    "overall": "bullish",
+    "score": 0.37,
+    "confidence": 95,
+    "summary": "Bullish (95%) - rally, rally, gain, advance, rebound"
+   }
+  },
   {
    "id": "2830a459d33d",
    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -38,6 +715,24 @@
    }
   },
   {
+   "id": "d98f4035470f",
+   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+   "pubDate": "2026-12-18T18:25:00+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 18:25:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+   "description": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they\u2019re working out how to make money doing it.",
+   "analysis": {
+    "assets": [],
+    "overall": "bullish",
+    "score": 1.0,
+    "confidence": 52,
+    "summary": "Bullish (52%) - up"
+   }
+  },
+  {
    "id": "d3d03981241f",
    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
    "pubDate": "2026-12-18T18:25:00+00:00",
@@ -61,24 +756,6 @@
     "score": -1.0,
     "confidence": 52,
     "summary": "Bearish (52%) - decline"
-   }
-  },
-  {
-   "id": "d98f4035470f",
-   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-   "pubDate": "2026-12-18T18:25:00+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 18:25:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-   "description": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they\u2019re working out how to make money doing it.",
-   "analysis": {
-    "assets": [],
-    "overall": "bullish",
-    "score": 1.0,
-    "confidence": 52,
-    "summary": "Bullish (52%) - up"
    }
   },
   {
@@ -133,6 +810,34 @@
     "score": 0,
     "confidence": 0,
     "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "2d9e400e8208",
+   "title": "NZDUSD and AUDUSD are trying to rebound off the lows, but there is still work to do",
+   "pubDate": "2026-12-18T18:05:39+00:00",
+   "pubDateDisplay": "Fri, 18 Dec 2026 18:05:39 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Technical Analysis"
+   ],
+   "link": "https://investinglive.com/technical-analysis/nzdusd-and-audusd-are-trying-to-rebound-off-the-lows-but-there-is-still-work-to-do/",
+   "description": "The NZDUSD and AUDUSD have both been under pressure in 2026, with the declines from their respective highs for the year being even more pronounced.The NZDUSD ended 2025 near 0.5753 and is currently trading near 0.5361, representing a decline of 6.81% on the year. However, the pair traded as high as 0.6094 on January 29 before moving to a low this week of 0.53045. That represents a decline of nearly 790 pips or 12.96% from the high to the low.For the AUDUSD, the pair ended 2025 near 0.6670 and is",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "6N",
+      "name": "NZ Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on NZ Dollar - no clear directional bias."
+     }
+    ],
+    "overall": "bearish",
+    "score": -0.48,
+    "confidence": 95,
+    "summary": "Bearish (95%) - not higher, falling, falling, falling, falling"
    }
   },
   {
@@ -2202,674 +2907,6 @@
    }
   },
   {
-   "id": "9714e49dbc43",
-   "title": "How managers can coach their teams as AI changes the job",
-   "pubDate": "2026-12-18T05:01:01+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 05:01:01 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-   "description": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "1c5b06a2a7b8",
-   "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-   "pubDate": "2026-12-18T05:00:52+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 05:00:52 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-   "description": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "416764c3171c",
-   "title": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
-   "pubDate": "2026-12-18T04:18:22+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 04:18:22 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "News"
-   ],
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/",
-   "description": "Why is the yen still weak when Japan keeps raising interest rates?Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines:Japan plans higher company taxes by 2031 to help pay for a record defence buildupBank of Japan raises interest rates to 1.50%, as widely expectedECB raises rates to 2.75%: why its own forecasts leave room for one more hikeBitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan saysAI's next bottleneck is heat and power:",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "GC",
-      "name": "Gold",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for Gold (52%) - risk-on or dollar strength pressures precious metals."
-     },
-     {
-      "symbol": "SI",
-      "name": "Silver",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Silver - no clear directional bias."
-     },
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for S&P 500 (76%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bearish",
-      "confidence": 88,
-      "explanation": "Bearish for Nasdaq 100 (88%) - risk-off or economic concerns weigh on equities."
-     },
-     {
-      "symbol": "NIY",
-      "name": "Nikkei 225",
-      "direction": "bearish",
-      "confidence": 76,
-      "explanation": "Bearish for Nikkei 225 (76%) - risk-off or economic concerns weigh on equities."
-     },
-     {
-      "symbol": "6A",
-      "name": "Australian Dollar",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for Australian Dollar (52%) - relative strength in this currency vs peers."
-     },
-     {
-      "symbol": "6J",
-      "name": "Japanese Yen",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for Japanese Yen (95%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "6B",
-      "name": "British Pound",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for British Pound (52%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for Crude Oil (95%) - demand concerns or supply glut pressures crude."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
-     }
-    ],
-    "overall": "neutral",
-    "score": -0.05,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "1b87d2775d09",
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "pubDate": "2026-12-18T03:58:03+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 03:58:03 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "description": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for Crude Oil (52%) - demand concerns or supply glut pressures crude."
-     }
-    ],
-    "overall": "bearish",
-    "score": -0.2,
-    "confidence": 95,
-    "summary": "Bearish (95%) - inflation, inflation, inflation"
-   }
-  },
-  {
-   "id": "9a02fca29fba",
-   "title": "Goldman sees Brent averaging $7 above US oil in 2027 as shipping costs stay high",
-   "pubDate": "2026-12-18T03:55:09+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 03:55:09 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Commodities"
-   ],
-   "link": "https://investinglive.com/commodities/goldman-sees-brent-averaging-7-above-us-oil-in-2027-as-shipping-costs-stay-high/",
-   "description": "Goldman's view matters most for anyone trading the gap between the two oil benchmarks, because it implies the 2027 futures price is too narrow. A wider gap does not have to mean dearer Brent: it can also come from US crude trading at a bigger discount. That would weigh on what US producers earn per barrel, while American refineries would gain from cheaper supplies than their European rivals. The forecast has two clear risks. More tanker attacks would push shipping costs and the gap higher, while",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for US Dollar (52%) - hawkish Fed or strong US data supports the dollar."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for Crude Oil (95%) - supply concerns or demand growth lifts crude prices."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.11,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "87f12d8ad81e",
-   "title": "Why is the yen still weak when Japan keeps raising interest rates?",
-   "pubDate": "2026-12-18T03:18:52+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 03:18:52 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Central Banks"
-   ],
-   "link": "https://investinglive.com/central-banks/why-is-the-yen-still-weak-when-japan-keeps-raising-interest-rates/",
-   "description": "The yen's muted response to Friday's hike suggests traders need more than another quarter point. The US side now matters at least as much as the Japanese one: signs that the Federal Reserve is finished raising rates could do more for the yen than one extra move from Tokyo. The risk for anyone betting against the currency is a sudden reversal. July's low near 164 per dollar was followed by official yen buying, so the closer the rate gets to that level, the more nervous traders are likely to becom",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "6J",
-      "name": "Japanese Yen",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for Japanese Yen (95%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -0.3,
-    "confidence": 95,
-    "summary": "Bearish (95%) - not up, not up, falls, fell, weak"
-   }
-  },
-  {
-   "id": "fd11b481b706",
-   "title": "Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines:",
-   "pubDate": "2026-12-18T02:59:11+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 02:59:11 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Central Banks"
-   ],
-   "link": "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/",
-   "description": "The message leans towards higher rates, which would normally support the yen and push up Japanese bond yields. But the hike was no surprise and two members opposed it, so the currency may need a firmer hint on timing to make a lasting gain. That puts the weight on Governor Ueda's press conference at 06:30 GMT (01:30 US Eastern). If he sounds patient, the yen could weaken again, which would raise the risk of Tokyo stepping in to support it. Japanese banks tend to gain from higher rates, while pro",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "6J",
-      "name": "Japanese Yen",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for Japanese Yen (95%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for Crude Oil (76%) - supply concerns or demand growth lifts crude prices."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bearish",
-      "confidence": 76,
-      "explanation": "Bearish for US Treasuries (76%) - rate hike expectations or inflation fears hit bonds."
-     }
-    ],
-    "overall": "bearish",
-    "score": -0.16,
-    "confidence": 95,
-    "summary": "Bearish (95%) - not rise, not rose, not gain, not up, not up"
-   }
-  },
-  {
-   "id": "7ecce7eeef88",
-   "title": "Bank of Japan raises interest rates to 1.50%, as widely expected",
-   "pubDate": "2026-12-18T02:53:14+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 02:53:14 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Central Banks"
-   ],
-   "link": "https://investinglive.com/central-banks/bank-of-japan-raises-interest-rates-to-1-50-as-widely-expected/",
-   "description": "Quick headline; I'll have more to come on this separately. ADDED, here is the full piece: Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines:Background:Preview: BOJ set to raise rates to 1.5% on Friday, but can it stop the yen's slide? This article was written by Eamonn Sheridan at investinglive.com.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "6J",
-      "name": "Japanese Yen",
-      "direction": "bearish",
-      "confidence": 64,
-      "explanation": "Bearish for Japanese Yen (64%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 64,
-    "summary": "Bearish (64%) - slide, rate hikes"
-   }
-  },
-  {
-   "id": "6221212b1e5a",
-   "title": "Japan plans higher company taxes by 2031 to help pay for a record defence buildup",
-   "pubDate": "2026-12-18T02:52:05+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 02:52:05 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "News"
-   ],
-   "link": "https://investinglive.com/news/japan-plans-higher-company-taxes-by-2031-to-help-pay-for-a-record-defence-buildup/",
-   "description": "For bond investors, a named source of money is better than an open-ended promise, so the plan may ease some of the worry about extra government debt at a time when interest rates in Japan are going up. The relief could be limited, because the rate and start date are still missing. For shares, the effect is uneven. Profitable companies that earn mostly in Japan have the most to lose from a higher rate, while defence suppliers stand to gain from the spending itself. The yen is unlikely to react mu",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "6J",
-      "name": "Japanese Yen",
-      "direction": "bearish",
-      "confidence": 76,
-      "explanation": "Bearish for Japanese Yen (76%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for US Dollar (95%) - dovish Fed or weak US data weakens the dollar."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.09,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "1d77168a2488",
-   "title": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
-   "pubDate": "2026-12-18T02:46:00+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 02:46:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "description": "Revenue drops again, with particular weakness in Greater China.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 64,
-    "summary": "Bearish (64%) - drops, weakness"
-   }
-  },
-  {
-   "id": "4262839d44e0",
-   "title": "USD/JPY has extended its losses today towards 161.10 ahead of expected BOJ hike",
-   "pubDate": "2026-12-18T02:26:02+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 02:26:02 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Central Banks"
-   ],
-   "link": "https://investinglive.com/central-banks/usd-jpy-has-extended-its-losses-today-towards-161-10-ahead-of-expected-boj-hike/",
-   "description": "The Bank of Japan is expected some time after 0230 GMT / 2130 US Eastern time. Governor Kurpoda will speak at 0630 GMT / 0130 US Eastern time. Earlier:Preview: BOJ set to raise rates to 1.5% on Friday, but can it stop the yen's slide? This article was written by Eamonn Sheridan at investinglive.com.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "6J",
-      "name": "Japanese Yen",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for Japanese Yen (52%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 52,
-    "summary": "Bearish (52%) - slide"
-   }
-  },
-  {
-   "id": "84c4fffaba4d",
-   "title": "ECB raises rates to 2.75%: why its own forecasts leave room for one more hike",
-   "pubDate": "2026-12-18T02:04:42+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 02:04:42 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Central Banks"
-   ],
-   "link": "https://investinglive.com/central-banks/ecb-raises-rates-to-2-75-why-its-own-forecasts-leave-room-for-one-more-hike/",
-   "description": "Short-dated German bonds took the biggest hit, because they are the most sensitive to where the ECB goes next. The two-year yield rose by a little over 0.1 percentage point to just above 3%, while the 10-year climbed to around 3.2%. Higher yields can support the euro, but weak growth limits how far that can run. Energy is the main swing factor: another jump in oil or gas would strengthen the case for a fourth hike, while a sustained fall could end the cycle at 2.75%.---The ECB's forecasts argue ",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "6E",
-      "name": "Euro",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on Euro - no clear directional bias."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 88,
-      "explanation": "Bullish for US Dollar (88%) - hawkish Fed or strong US data supports the dollar."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for Crude Oil (95%) - demand concerns or supply glut pressures crude."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for US Treasuries (95%) - rate cut expectations or safe-haven flows lift bonds."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.02,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "0d01db71d7c0",
-   "title": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
-   "pubDate": "2026-12-18T01:50:44+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 01:50:44 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Cryptocurrency"
-   ],
-   "link": "https://investinglive.com/cryptocurrency/bitcoin-etf-short-interest-hits-a-record-as-quantum-fears-deepen-jpmorgan-says/",
-   "description": "The positioning extremes did not stop a relief rally on Thursday. Ether outpaced Bitcoin, rising almost 10% to around $1,490, while Strategy (MSTR) was up roughly 9% to 10% in afternoon trade and IBIT gained about 5%. A rally in chip stocks improved wider risk appetite, so the bounce is not clear evidence of short covering. ETF demand is still missing: US spot Bitcoin funds lost about $1.06 billion over the five sessions to December 16. Heavy short interest could amplify a rally if those positio",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "GC",
-      "name": "Gold",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on Gold - no clear directional bias."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bearish",
-      "confidence": 76,
-      "explanation": "Bearish for Nasdaq 100 (76%) - risk-off or economic concerns weigh on equities."
-     }
-    ],
-    "overall": "bearish",
-    "score": -0.39,
-    "confidence": 95,
-    "summary": "Bearish (95%) - not rising, not rally, not rally, not gained, not rebound"
-   }
-  },
-  {
-   "id": "e44ff6d93308",
-   "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-   "pubDate": "2026-12-18T01:48:52+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 01:48:52 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-   "description": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0.0,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "bcf171974cea",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "pubDate": "2026-12-18T01:45:00+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 01:45:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "description": "\u201cI cannot get my head around spending.\u201d",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "c7506ca4c5b1",
-   "title": "AI's next bottleneck is heat and power: why CICC likes liquid cooling for 2027",
-   "pubDate": "2026-12-18T01:27:01+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 01:27:01 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Stocks"
-   ],
-   "link": "https://investinglive.com/stocks/ai-s-next-bottleneck-is-heat-and-power-why-cicc-likes-liquid-cooling-for-2027/",
-   "description": "The theme matters in Asia, where many makers of cooling parts, power supplies and electrical equipment are listed in China, Taiwan, Japan and South Korea. Any sign that AI spending is holding up would support them, although they can fall harder than the chipmakers when confidence slips, because many are smaller companies with only a few large customers. Copper is the commodity to watch, since it is used in cooling plates, cables and transformers. Natural gas also stands to gain if more data cent",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for Crude Oil (76%) - supply concerns or demand growth lifts crude prices."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.09,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "525fd8d82caa",
-   "title": "PBOC sets USD/ CNY reference rate for today at 6.7060 (vs. estimate at 6.7015)",
-   "pubDate": "2026-12-18T01:16:02+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 01:16:02 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Central Banks"
-   ],
-   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7060-vs-estimate-at-6-7015/",
-   "description": "Earlier:Yuan's slide probably suited the PBOC, until its first nudge back since March---The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. PBOC injects 246.5 billion yuan of overnight reverse repurchase operations, rate 1.25%262.5 billion yuan of overnight reverse repos mature todaynet drain of 16 billion yuan This article was written by Eamonn Sheridan at investinglive.com.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 52,
-    "summary": "Bearish (52%) - slide"
-   }
-  },
-  {
-   "id": "816623437440",
-   "title": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-   "pubDate": "2026-12-18T01:07:00+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 01:07:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-   "description": "Micron\u2019s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "f235fd0dde32",
-   "title": "PBOC is expected to set the USD/CNY reference rate at 6.7015 \u2013 Reuters estimate",
-   "pubDate": "2026-12-18T00:50:11+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 00:50:11 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Central Banks"
-   ],
-   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7015-reuters-estimate/",
-   "description": "A softer yuan usually weighs on currencies tied to Chinese demand, with the Australian and New Zealand dollars the first to feel it, and it makes life harder for Asian exporters competing with China. Thursday's firmer midpoint should help to contain that pressure for now. Further midpoints on the strong side of estimates would probably steady the yuan and offer some relief to the rest of the region. A return to weaker settings would suggest Beijing is happy to let the slide resume. The Fed remai",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 88,
-      "explanation": "Bullish for US Dollar (88%) - hawkish Fed or strong US data supports the dollar."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
-     }
-    ],
-    "overall": "bullish",
-    "score": 0.2,
-    "confidence": 95,
-    "summary": "Bullish (95%) - rise, rises, rises, rises, rises"
-   }
-  },
-  {
    "id": "c9b50414852c",
    "title": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
    "pubDate": "2026-12-17T23:33:36+00:00",
@@ -2879,24 +2916,6 @@
    "categories": [],
    "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
    "description": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "4fb33b7b8f3a",
-   "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-   "pubDate": "2026-12-17T23:15:12+00:00",
-   "pubDateDisplay": "Thu, 17 Dec 2026 23:15:12 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-   "description": "It's the first approval of a product that combines GLP-1 \u2013 the active ingredient in Novo's Wegovy \u2013 with another compound that targets the amylin pathway.",
    "analysis": {
     "assets": [],
     "overall": "neutral",
@@ -2921,78 +2940,6 @@
     "score": -1.0,
     "confidence": 76,
     "summary": "Bearish (76%) - drop, misses, misses"
-   }
-  },
-  {
-   "id": "98c88e9872e6",
-   "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-   "pubDate": "2026-12-17T21:40:31+00:00",
-   "pubDateDisplay": "Thu, 17 Dec 2026 21:40:31 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-   "description": "SpaceX\u2019s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon\u2019s technology strategy.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "975fe5feade2",
-   "title": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
-   "pubDate": "2026-12-17T21:33:21+00:00",
-   "pubDateDisplay": "Thu, 17 Dec 2026 21:33:21 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "description": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "8316e8050298",
-   "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
-   "pubDate": "2026-12-17T18:10:00+00:00",
-   "pubDateDisplay": "Thu, 17 Dec 2026 18:10:00 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
-   "description": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "582fbd58325e",
-   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-   "pubDate": "2026-12-17T18:01:52+00:00",
-   "pubDateDisplay": "Thu, 17 Dec 2026 18:01:52 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-   "description": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
    }
   },
   {
@@ -3326,70 +3273,6 @@
     ],
     "overall": "neutral",
     "score": 0.11,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "e9652752d2ac",
-   "title": "Sterling Hits 20-Month Low as BoE Hike Bets Waver \u2013 Europe Market Wrap",
-   "pubDate": "2026-12-16T12:34:34+00:00",
-   "pubDateDisplay": "Wed, 16 Dec 2026 12:34:34 +0000",
-   "source": "FinancialJuice",
-   "category": "forex",
-   "categories": [
-    "Daily Dose",
-    "EU"
-   ],
-   "link": "https://features.financialjuice.com/2026/12/16/sterling-hits-20-month-low-as-boe-hike-bets-waver-europe-market-wrap/",
-   "description": "Technology stocks led US equity futures higher in another attempt at a recovery after strong early gains gave way to losses in each of the previous two sessions. Nasdaq 100 futures climbed 1.1%, while S&#38;P 500 contracts advanced 0.6%. Artificial intelligence stocks led premarket gains, with Anthropic rallying more than 3% amid growing optimism surrounding its upcoming model. Nvidia also advanced despite fresh reports of controversy surrounding Chief Executive Officer Jensen Huang. Signs of fr",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for Nasdaq 100 (52%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "6E",
-      "name": "Euro",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for Euro (52%) - relative weakness in this currency vs peers."
-     },
-     {
-      "symbol": "6B",
-      "name": "British Pound",
-      "direction": "bullish",
-      "confidence": 64,
-      "explanation": "Bullish for British Pound (64%) - relative strength in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bearish",
-      "confidence": 52,
-      "explanation": "Bearish for US Treasuries (52%) - rate hike expectations or inflation fears hit bonds."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.14,
     "confidence": 50,
     "summary": "Neutral / mixed signals"
    }
