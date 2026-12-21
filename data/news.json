@@ -1,6 +1,594 @@
 {
- "generated": "2026-12-20T23:07:05.853256+00:00",
+ "generated": "2026-12-21T04:19:39.537190+00:00",
  "news": [
+  {
+   "id": "b46e05a629c7",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "pubDate": "2026-12-21T04:15:00+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 04:15:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "description": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "52ef3a67aa50",
+   "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+   "pubDate": "2026-12-21T04:11:00+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 04:11:00 GMT",
+   "source": "MarketWatch",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+   "description": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "e8c8fc41b5d1",
+   "title": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide",
+   "pubDate": "2026-12-21T03:56:57+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 03:56:57 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Commodities"
+   ],
+   "link": "https://investinglive.com/commodities/gold-copper-and-power-3-commodity-calls-from-goldman-s-desk-as-ai-and-the-fed-collide/",
+   "description": "For gold, the near-term driver remains the Fed: each hawkish surprise raises the cost of holding bullion, while steady central bank buying limits the downside. Copper's link to AI-equity sentiment means tech volatility can matter more than mine supply in the short run, though a more balanced market reduces the risk of another sharp leg lower. US power prices and utilities in data-centre-heavy states such as Texas and Virginia stand out as beneficiaries if build-outs continue through 2028.---Earl",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "GC",
+      "name": "Gold",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Gold - no clear directional bias."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for US Dollar (95%) - dovish Fed or weak US data weakens the dollar."
+     }
+    ],
+    "overall": "bullish",
+    "score": 0.15,
+    "confidence": 95,
+    "summary": "Bullish (95%) - rising, up, up, higher, higher"
+   }
+  },
+  {
+   "id": "093e5a94fac7",
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "pubDate": "2026-12-21T03:38:01+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 03:38:01 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "description": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "2d0135daab5f",
+   "title": "UBS sees copper at $15,500 by end-2027 as grid and AI demand outpace supply",
+   "pubDate": "2026-12-21T03:27:41+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 03:27:41 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Commodities"
+   ],
+   "link": "https://investinglive.com/commodities/ubs-sees-copper-at-15-500-by-end-2027-as-grid-and-ai-demand-outpace-supply/",
+   "description": "UBS's target sits well above current levels after copper's slide since October, which gives longer-term buyers a reference point and may encourage dip-buying. Near term, copper is likely to keep trading as an AI-sentiment and trade-policy proxy, so moves in tech stocks and US tariff headlines matter more than mine news. Chinese demand data remain the key swing factor. Miners and grid-equipment suppliers stand to benefit if the structural supply squeeze plays out as UBS expects.---Copper rises fr",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for Nasdaq 100 (52%) - risk-on sentiment or positive data supports equity indices."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.12,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "9fd3de308711",
+   "title": "RBA cuts as soon as May? PwC's Lomas drops hike call for a long pause, then easing",
+   "pubDate": "2026-12-21T02:58:22+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 02:58:22 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Central Banks"
+   ],
+   "link": "https://investinglive.com/central-banks/rba-cuts-as-soon-as-may-pwc-s-lomas-drops-hike-call-for-a-long-pause-then-easing/",
+   "description": "Earlier-cut talk from a prominent economist adds to a gradual repricing of the RBA path away from further hikes, which is mildly negative for the Australian dollar and supportive of front-end Australian bonds. The bar to a cut as early as May is high while credit growth stays strong and inflation remains above target. Tuesday's December minutes are the next test of whether the board is warming to easing or still guarding against more inflation. Lower oil prices are a key support for the dovish c",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "6A",
+      "name": "Australian Dollar",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for Australian Dollar (95%) - relative weakness in this currency vs peers."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for US Dollar (95%) - dovish Fed or weak US data weakens the dollar."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for Crude Oil (95%) - demand concerns or supply glut pressures crude."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bearish",
+      "confidence": 52,
+      "explanation": "Bearish for US Treasuries (52%) - rate hike expectations or inflation fears hit bonds."
+     }
+    ],
+    "overall": "bearish",
+    "score": -0.19,
+    "confidence": 95,
+    "summary": "Bearish (95%) - not up, not higher, not rate cut, not easing, not easing"
+   }
+  },
+  {
+   "id": "750e9443c5db",
+   "title": "BOJ's quarterly hiking path to continue: Goldman sees 1.75% in March, 2% by June",
+   "pubDate": "2026-12-21T02:32:55+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 02:32:55 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Central Banks"
+   ],
+   "link": "https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/",
+   "description": "A steady quarterly BOJ path gives the yen limited near-term support, because the Fed is also tightening and the rate gap stays wide. Ruling out January removes one potential yen catalyst, which leaves USD/JPY sensitive to US data and to any warnings from Tokyo about currency moves. Higher Japanese rates keep upward pressure on JGB yields, particularly at the short end. A faster-than-expected yen slide is the main risk that could bring the next hike forward.---Friday was rate hike day:investingLi",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "6J",
+      "name": "Japanese Yen",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for Japanese Yen (95%) - relative weakness in this currency vs peers."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for US Treasuries (52%) - rate cut expectations or safe-haven flows lift bonds."
+     }
+    ],
+    "overall": "bearish",
+    "score": -0.18,
+    "confidence": 95,
+    "summary": "Bearish (95%) - not rose, not beat, not support, slide, slide"
+   }
+  },
+  {
+   "id": "b7eaa211edc8",
+   "title": "Oil's $30 slide may have gone too far as Goldman sees risks skewed higher into 2027",
+   "pubDate": "2026-12-21T02:08:01+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 02:08:01 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Commodities"
+   ],
+   "link": "https://investinglive.com/commodities/oil-s-30-slide-may-have-gone-too-far-as-goldman-sees-risks-skewed-higher-into-2027/",
+   "description": "With Brent around $88 and below Goldman's fair-value estimate, the bar for further downside looks higher. Any stall in Iran peace efforts could quickly rebuild the risk premium. Physical buyers returning on dips would add support, while short-dated speculative positioning in crude is already lean, so the pain trade is higher. Refining margins and diesel cracks look stickier than crude, which keeps pressure on fuel costs and inflation even if oil drifts. The bigger downside call is in European ga",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bearish",
+      "confidence": 64,
+      "explanation": "Bearish for US Dollar (64%) - dovish Fed or weak US data weakens the dollar."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bullish",
+      "confidence": 95,
+      "explanation": "Bullish for Crude Oil (95%) - supply concerns or demand growth lifts crude prices."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.04,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "9783be8753ca",
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "pubDate": "2026-12-21T01:35:58+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 01:35:58 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+   "analysis": {
+    "assets": [],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 64,
+    "summary": "Bearish (64%) - down, down"
+   }
+  },
+  {
+   "id": "eb8c3b3a559a",
+   "title": "China holds lending rates for 19th month, but the overnight rate is now the one to watch",
+   "pubDate": "2026-12-21T01:30:50+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 01:30:50 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Central Banks"
+   ],
+   "link": "https://investinglive.com/central-banks/china-holds-lending-rates-for-19th-month-but-the-overnight-rate-is-now-the-one-to-watch/",
+   "description": "The hold was fully expected and had little direct effect on markets. For traders, the more important gauge is now the PBOC's 1.25% overnight rate and the interbank DR001 rate it targets, since any easing is likely to show up there before it reaches the LPR. With the Fed tightening, a Chinese rate cut would widen the yield gap and pressure the yuan, which Beijing says it wants to see rise in an orderly way. That leaves fiscal spending and state share buying to do the heavy lifting for equities an",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.08,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "b89ba0c7359a",
+   "title": "PBOC sets USD/ CNY reference rate for today at 6.7083 (vs. estimate at 6.7104)",
+   "pubDate": "2026-12-21T01:18:01+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 01:18:01 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Central Banks"
+   ],
+   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7083-vs-estimate-at-6-7104/",
+   "description": "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here. PBOC injects 396 billion yuan of overnight reverse repurchase operations, rate 1.25% 246.5 billion yuan of overnight reverse repos mature todaynet injection of 149.5 billion yuanEarlier:China's stock backstop may get bigger and more open, a state-linked paper hints This article was written by Eamonn Sheridan at investinglive.com.",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "9a80de28bb54",
+   "title": "Anthropic joins Nasdaq-100 after doubling in 4 weeks, now above the median target",
+   "pubDate": "2026-12-21T00:58:00+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 00:58:00 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Stocks"
+   ],
+   "link": "https://investinglive.com/stocks/anthropic-joins-nasdaq-100-after-doubling-in-4-weeks-now-above-the-median-target/",
+   "description": "Anthropic's entry adds a large new weight to the Nasdaq-100, so index-tracking funds have had to buy billions of dollars of its shares, partly funded by trimming other members. With the forced buying now done, the stock faces a test of underlying demand, and post-inclusion fades are common. Trading above most analyst targets also raises the bar: further gains likely need target upgrades or fresh evidence of enterprise growth. For the wider AI trade, Anthropic's run adds to signs that investors a",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "GC",
+      "name": "Gold",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Gold - no clear directional bias."
+     },
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bearish",
+      "confidence": 76,
+      "explanation": "Bearish for S&P 500 (76%) - risk-off or economic concerns weigh on equities."
+     },
+     {
+      "symbol": "NQ",
+      "name": "Nasdaq 100",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     }
+    ],
+    "overall": "bullish",
+    "score": 0.42,
+    "confidence": 95,
+    "summary": "Bullish (95%) - rising, rising, gains, strong, strength"
+   }
+  },
+  {
+   "id": "f40218653e8f",
+   "title": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
+   "pubDate": "2026-12-21T00:41:59+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 00:41:59 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "News"
+   ],
+   "link": "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/",
+   "description": "Credit growing at its fastest pace in over a year gives the RBA little reason to signal early cuts, supporting the Australian dollar at the margin and keeping short-dated Australian bond yields firm. Markets leaning towards rate cuts around mid-2027 may need stronger evidence of slowing demand before adding to those bets. The data rarely moves markets on its own, but it reinforces a hawkish backdrop heading into fourth-quarter inflation figures.---The RBA sells gold again, reviving memories of t",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "GC",
+      "name": "Gold",
+      "direction": "bullish",
+      "confidence": 52,
+      "explanation": "Bullish for Gold (52%) - safe-haven demand or dollar weakness typically lifts precious metals."
+     },
+     {
+      "symbol": "6A",
+      "name": "Australian Dollar",
+      "direction": "bullish",
+      "confidence": 95,
+      "explanation": "Bullish for Australian Dollar (95%) - relative strength in this currency vs peers."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bullish",
+      "confidence": 88,
+      "explanation": "Bullish for US Dollar (88%) - hawkish Fed or strong US data supports the dollar."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "bullish",
+      "confidence": 64,
+      "explanation": "Bullish for US Treasuries (64%) - rate cut expectations or safe-haven flows lift bonds."
+     }
+    ],
+    "overall": "bullish",
+    "score": 0.35,
+    "confidence": 95,
+    "summary": "Bullish (95%) - rise, rises, rose, rose, rose"
+   }
+  },
+  {
+   "id": "aa636e65e147",
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.7104 \u2013 Reuters estimate",
+   "pubDate": "2026-12-21T00:19:42+00:00",
+   "pubDateDisplay": "Mon, 21 Dec 2026 00:19:42 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Central Banks"
+   ],
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7104-reuters-estimate/",
+   "description": "Earlier:China's stock backstop may get bigger and more open, a state-linked paper hints--The People\u2019s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets. China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading d",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "bearish",
+      "confidence": 64,
+      "explanation": "Bearish for US Dollar (64%) - dovish Fed or weak US data weakens the dollar."
+     }
+    ],
+    "overall": "bearish",
+    "score": -1.0,
+    "confidence": 64,
+    "summary": "Bearish (64%) - not strength, not growth"
+   }
+  },
+  {
+   "id": "47c0651d3640",
+   "title": "China's stock backstop may get bigger and more open, a state-linked paper hints",
+   "pubDate": "2026-12-20T23:58:27+00:00",
+   "pubDateDisplay": "Sun, 20 Dec 2026 23:58:27 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Stock market update"
+   ],
+   "link": "https://investinglive.com/stock-market-update/china-s-stock-backstop-may-get-bigger-and-more-open-a-state-linked-paper-hints/",
+   "description": "If the ideas become policy, a formal funding guarantee would make the national team a more credible floor under Chinese large caps. That could lower downside volatility in the CSI 300 and the big ETFs the team trades. Quarterly disclosure would cut speculation about when the state is buying, but could also make its moves easier to trade around, which is why some economists oppose it. Until something is announced, ETF turnover remains the best guide to state support. Any confirmed upgrade would l",
+   "analysis": {
+    "assets": [],
+    "overall": "bearish",
+    "score": -0.41,
+    "confidence": 95,
+    "summary": "Bearish (95%) - not up, not support, not support, not support, not support"
+   }
+  },
+  {
+   "id": "fcc5368fb83d",
+   "title": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
+   "pubDate": "2026-12-20T23:45:53+00:00",
+   "pubDateDisplay": "Sun, 20 Dec 2026 23:45:53 GMT",
+   "source": "CNBC",
+   "category": "general",
+   "categories": [],
+   "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "description": "There are meaningless technical indicators, and there are meaningful ones.",
+   "analysis": {
+    "assets": [],
+    "overall": "neutral",
+    "score": 0,
+    "confidence": 0,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "5a9f6e7ab9d6",
+   "title": "US envoys pitched Europe a Russian gas return and 30% cheaper prices, WSJ reports",
+   "pubDate": "2026-12-20T23:33:50+00:00",
+   "pubDateDisplay": "Sun, 20 Dec 2026 23:33:50 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Commodities"
+   ],
+   "link": "https://investinglive.com/commodities/us-envoys-pitched-europe-a-russian-gas-return-and-30-cheaper-prices-wsj-reports/",
+   "description": "For European gas, the report adds a two-way risk. Any sign that a peace deal includes restarted Russian pipeline flows would weigh on prices, while Europe's firm resistance limits that risk for now. On oil products, the combination of US pressure on Ukraine to stop hitting Russian refineries and European agencies withholding strike plans from Washington suggests the refinery campaign may continue, which supports diesel. Talks remain deadlocked on Putin's core demands, so the geopolitical premium",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "ES",
+      "name": "S&P 500",
+      "direction": "bullish",
+      "confidence": 76,
+      "explanation": "Bullish for S&P 500 (76%) - risk-on sentiment or positive data supports equity indices."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "bullish",
+      "confidence": 95,
+      "explanation": "Bullish for Crude Oil (95%) - supply concerns or demand growth lifts crude prices."
+     }
+    ],
+    "overall": "neutral",
+    "score": 0.14,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
+  {
+   "id": "e769931141d8",
+   "title": "UBS says buy the gold dip before Fed tightening peaks in early 2027",
+   "pubDate": "2026-12-20T23:02:24+00:00",
+   "pubDateDisplay": "Sun, 20 Dec 2026 23:02:24 GMT",
+   "source": "ForexLive",
+   "category": "forex",
+   "categories": [
+    "Commodities"
+   ],
+   "link": "https://investinglive.com/commodities/ubs-says-buy-the-gold-dip-before-fed-tightening-peaks-in-early-2027/",
+   "description": "The note gives dip-buyers a timetable: hold on until Fed tightening peaks in early 2027, when lower real yields could turn from a headwind into support. Until then, gold is likely to stay sensitive to US real yields and the dollar, so hawkish Fed signals and firm US data remain the main near-term risks. Steady central bank and Chinese demand should help limit the downside. For gold-focused traders, rebalancing advice from a major wealth manager also points to buying interest on pullbacks rather ",
+   "analysis": {
+    "assets": [
+     {
+      "symbol": "GC",
+      "name": "Gold",
+      "direction": "bearish",
+      "confidence": 95,
+      "explanation": "Bearish for Gold (95%) - risk-on or dollar strength pressures precious metals."
+     },
+     {
+      "symbol": "USD",
+      "name": "US Dollar",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Dollar - no clear directional bias."
+     },
+     {
+      "symbol": "OIL",
+      "name": "Crude Oil",
+      "direction": "neutral",
+      "confidence": 0,
+      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
+     },
+     {
+      "symbol": "BONDS",
+      "name": "US Treasuries",
+      "direction": "neutral",
+      "confidence": 50,
+      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
+     }
+    ],
+    "overall": "neutral",
+    "score": -0.03,
+    "confidence": 50,
+    "summary": "Neutral / mixed signals"
+   }
+  },
   {
    "id": "26378c440bc7",
    "title": "5 ways to invest in an aging America, and why BofA is wary of consumer staples",
@@ -1639,50 +2227,6 @@
    }
   },
   {
-   "id": "f35fbe8a3ce1",
-   "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-   "pubDate": "2026-12-18T23:12:00+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 23:12:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-   "description": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-   "analysis": {
-    "assets": [],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 52,
-    "summary": "Bearish (52%) - not surge"
-   }
-  },
-  {
-   "id": "066c29872ffe",
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "pubDate": "2026-12-18T22:43:03+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 22:43:03 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -1.0,
-    "confidence": 52,
-    "summary": "Bearish (52%) - fall"
-   }
-  },
-  {
    "id": "408d2e9e7680",
    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "pubDate": "2026-12-18T22:13:40+00:00",
@@ -1779,76 +2323,6 @@
    }
   },
   {
-   "id": "f1b9c5adbe36",
-   "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
-   "pubDate": "2026-12-18T22:01:00+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 22:01:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "description": "\u201cDemand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,\u201d an analyst says.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "025a2d594af0",
-   "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-   "pubDate": "2026-12-18T21:47:27+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 21:47:27 GMT",
-   "source": "CNBC",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-   "description": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0.0,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "5caca39afd68",
-   "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
-   "pubDate": "2026-12-18T21:47:00+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 21:47:00 GMT",
-   "source": "MarketWatch",
-   "category": "general",
-   "categories": [],
-   "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-   "description": "Nvidia\u2019s stock performance ranks second-to-last in a major chip index for the year.",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0,
-    "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
    "id": "6c4b8da1345b",
    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "pubDate": "2026-12-18T21:27:34+00:00",
@@ -1935,26 +2409,6 @@
    }
   },
   {
-   "id": "789ccf59816f",
-   "title": "USDCAD Technicals: The USDCAD is down for the 2nd day in a row, but only into the close support target",
-   "pubDate": "2026-12-18T20:20:06+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 20:20:06 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Technical Analysis"
-   ],
-   "link": "https://investinglive.com/technical-analysis/usdcad-technicals-the-usdcad-is-down-for-the-2nd-day-in-a-row-but-only-into-the-close-support-target/",
-   "description": "The daily chart: Old resistance is now supportThe USDCAD bottomed for the year in early February. Since then, the price has been trending to the upside with a series of higher highs and higher lows, although there has been plenty of up-and-down volatility along the way.Looking at the daily chart, the most recent leg to the upside started in early December and extended to a new high for the year at 1.44915 in Wednesday's trading.The move higher took the price above a key swing area going back to ",
-   "analysis": {
-    "assets": [],
-    "overall": "neutral",
-    "score": 0.09,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
    "id": "84b09ec8c3df",
    "title": "Week Ahead: Economic Indicators 21st \u2013 25th December (US)",
    "pubDate": "2026-12-18T20:05:32+00:00",
@@ -2005,335 +2459,6 @@
    }
   },
   {
-   "id": "4d4dc1c4a87e",
-   "title": "BMO sees two Fed hikes in 2027 and wonders if bond buyers will get another crack at 5.36%",
-   "pubDate": "2026-12-18T19:34:20+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 19:34:20 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Forex"
-   ],
-   "link": "https://investinglive.com/forex/bmo-sees-two-fed-hikes-in-2027-and-wonders-if-bond-buyers-will-get-another-crack-at-5-36/",
-   "description": "If you're looking for a forecast for 6% US 10-year Treasury yields in 2027, you won't find it at BMO.Ian Lyngen and his team are out with their annual US rates outlook today, titled Aging Bear, and while they're bearish on bonds to start the year, they think we're getting close to the end of the move.They see the Fed hiking in January and March before sitting on its hands well into 2028. That would put the effective Fed funds rate at 4.63%.As for 10s, they wouldn't be surprised to see a retest o",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bullish",
-      "confidence": 88,
-      "explanation": "Bullish for US Treasuries (88%) - rate cut expectations or safe-haven flows lift bonds."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.11,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "b70a0fc3e0be",
-   "title": "US stocks extend the rally as the S&P 500 climbs another 1.3%",
-   "pubDate": "2026-12-18T18:40:36+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 18:40:36 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Stocks"
-   ],
-   "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-as-the-s-p-500-climbs-another-1-3/",
-   "description": "Yesterday I wrote that the first test of the rebound in equities would come with Micron earnings after the bell.Well, Micron is down 7% today and the Nasdaq is up another 1.4%.I think that tells you quite a bit about this market.The chipmaker beat earnings estimates but warned about headwinds from US export controls, weakness in China and tighter regulations around data centers. A week ago, that might have been enough to sink the entire market.Instead, we're seeing a broadening of the rally foll",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for Nasdaq 100 (76%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "YM",
-      "name": "Dow Jones",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Dow Jones - no clear directional bias."
-     }
-    ],
-    "overall": "bullish",
-    "score": 0.37,
-    "confidence": 95,
-    "summary": "Bullish (95%) - rally, rally, gain, advance, rebound"
-   }
-  },
-  {
-   "id": "2d9e400e8208",
-   "title": "NZDUSD and AUDUSD are trying to rebound off the lows, but there is still work to do",
-   "pubDate": "2026-12-18T18:05:39+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 18:05:39 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Technical Analysis"
-   ],
-   "link": "https://investinglive.com/technical-analysis/nzdusd-and-audusd-are-trying-to-rebound-off-the-lows-but-there-is-still-work-to-do/",
-   "description": "The NZDUSD and AUDUSD have both been under pressure in 2026, with the declines from their respective highs for the year being even more pronounced.The NZDUSD ended 2025 near 0.5753 and is currently trading near 0.5361, representing a decline of 6.81% on the year. However, the pair traded as high as 0.6094 on January 29 before moving to a low this week of 0.53045. That represents a decline of nearly 790 pips or 12.96% from the high to the low.For the AUDUSD, the pair ended 2025 near 0.6670 and is",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "6N",
-      "name": "NZ Dollar",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on NZ Dollar - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -0.48,
-    "confidence": 95,
-    "summary": "Bearish (95%) - not higher, falling, falling, falling, falling"
-   }
-  },
-  {
-   "id": "35d7b80a1fc2",
-   "title": "European stocks close higher as US stocks extend their rebound into the weekend",
-   "pubDate": "2026-12-18T16:56:17+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 16:56:17 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Stocks"
-   ],
-   "link": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/",
-   "description": "As London and European traders head for the exits for the trading week, the major European stock indices are closing higher across the board. Germany's DAX led the way with a gain of 1.21%, followed by Italy's FTSE MIB, which rose 1.08%.The gains come as US stocks build on yesterday's sharp rebound, with the Dow industrial average leading the way higher today. The rally comes despite the backdrop of higher interest rates and concerns that central bankers still have more work to do to bring infla",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for Nasdaq 100 (95%) - risk-off or economic concerns weigh on equities."
-     },
-     {
-      "symbol": "YM",
-      "name": "Dow Jones",
-      "direction": "bullish",
-      "confidence": 88,
-      "explanation": "Bullish for Dow Jones (88%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "6A",
-      "name": "Australian Dollar",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Australian Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "6E",
-      "name": "Euro",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for Euro (95%) - relative strength in this currency vs peers."
-     },
-     {
-      "symbol": "6N",
-      "name": "NZ Dollar",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on NZ Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "6J",
-      "name": "Japanese Yen",
-      "direction": "bullish",
-      "confidence": 64,
-      "explanation": "Bullish for Japanese Yen (64%) - relative strength in this currency vs peers."
-     },
-     {
-      "symbol": "6B",
-      "name": "British Pound",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for British Pound (52%) - relative strength in this currency vs peers."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "bullish",
-      "confidence": 88,
-      "explanation": "Bullish for US Treasuries (88%) - rate cut expectations or safe-haven flows lift bonds."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.05,
-    "confidence": 50,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "a7efa85905d4",
-   "title": "US stock indices extend gains. What has the rally done for the technical bias?",
-   "pubDate": "2026-12-18T15:55:21+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 15:55:21 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Stocks"
-   ],
-   "link": "https://investinglive.com/stocks/us-stock-indices-extend-gains-what-has-the-rally-done-for-the-technical-bias/",
-   "description": "The broader US stock indices are extending yesterday's oversized gains, which saw both the Nasdaq Composite and Nasdaq 100 indices rise by more than 4%. Today's gains are more modest, but a positive week appears to be in the cards for each of the broader indices after three consecutive weeks of declines.Technically, the rebound has taken each of the indices above some key resistance targets, giving the buyers more control. However, there is still work to do if the corrective move higher is to de",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "bullish",
-      "confidence": 88,
-      "explanation": "Bullish for S&P 500 (88%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for Nasdaq 100 (76%) - risk-on sentiment or positive data supports equity indices."
-     }
-    ],
-    "overall": "bullish",
-    "score": 0.33,
-    "confidence": 95,
-    "summary": "Bullish (95%) - rise, rally, rally, rally, rally"
-   }
-  },
-  {
-   "id": "f0c6993e606c",
-   "title": "Prop trading challenge: My accounts made $437.58 today. Why would another $20 be better earned on Monday?",
-   "pubDate": "2026-12-18T15:53:32+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 15:53:32 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Education"
-   ],
-   "link": "https://investinglive.com/education/prop-trading-challenge-my-accounts-made-437-58-today-why-would-another-20-be-better-earned-on-monday/",
-   "description": "My two $5,000 accounts gained a combined $437.58 on Friday. On one of them, another $20 today would leave me short of passing Phase 1. The same $20 on Monday could get me through.Suppose I offered you a choice. You can make another $20 trading the Nasdaq this afternoon, or you can make exactly the same $20 on your next trading day.Which would you prefer?On one of my two remaining prop trading accounts, I\u2019ll take Monday\u2019s $20. And I can tell you why to the cent.On Day 5, I finished $6.23 down acr",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bullish",
-      "confidence": 76,
-      "explanation": "Bullish for Nasdaq 100 (76%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for US Dollar (52%) - hawkish Fed or strong US data supports the dollar."
-     }
-    ],
-    "overall": "bullish",
-    "score": 0.38,
-    "confidence": 95,
-    "summary": "Bullish (95%) - rises, rally, gain, gain, gains"
-   }
-  },
-  {
-   "id": "a28170dafea1",
-   "title": "Prop trading challenge Day 5: I made 198 trades, lost $6.23 and learned an expensive lesson about when to stop",
-   "pubDate": "2026-12-18T15:32:05+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 15:32:05 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Education"
-   ],
-   "link": "https://investinglive.com/education/prop-trading-challenge-day-5-i-made-198-trades-lost-6-23-and-learned-an-expensive-lesson-about-when-to-stop/",
-   "description": "There is something slightly ridiculous about spending hours trading the financial markets, executing 198 trade tickets across two accounts and finishing the day with a combined loss of $6.23.Especially when doing absolutely nothing would have produced a better financial result.Welcome to Day 5 of my prop trading challenge at investingLive.And while the financial loss on Thursday, December 17, was almost negligible, I would argue that the educational value of this particular trading day could be ",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on S&P 500 - no clear directional bias."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Nasdaq 100 - no clear directional bias."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on US Dollar - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -0.33,
-    "confidence": 95,
-    "summary": "Bearish (95%) - not recover, fell, declined, declined, down"
-   }
-  },
-  {
    "id": "03341ed6474b",
    "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "pubDate": "2026-12-18T15:15:23+00:00",
@@ -2348,180 +2473,6 @@
     "overall": "neutral",
     "score": 0,
     "confidence": 0,
-    "summary": "Neutral / mixed signals"
-   }
-  },
-  {
-   "id": "9ed0c0fe4e32",
-   "title": "Gold Technicals: The technical bias is lower for gold, but ups and downs still dominate",
-   "pubDate": "2026-12-18T15:00:26+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 15:00:26 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Commodities"
-   ],
-   "link": "https://investinglive.com/commodities/gold-technicals-the-technical-bias-is-lower-for-gold-but-ups-and-downs-still-dominate/",
-   "description": "The price of gold has been trading in an up-and-down fashion this week, but with a distinct bearish tilt.The high for the week was reached on Monday at $3,747.68, while the low was reached on Wednesday at $3,613.41. That represents a trading range of $134.27, with sellers doing a better job of keeping a lid on the corrective moves higher as the week progressed.Of note technically, Wednesday's low extended below the low from December 4 before bouncing back to the upside. Meanwhile, the high on Mo",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "GC",
-      "name": "Gold",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on Gold - no clear directional bias."
-     },
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for US Dollar (95%) - dovish Fed or weak US data weakens the dollar."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
-     }
-    ],
-    "overall": "bearish",
-    "score": -0.24,
-    "confidence": 95,
-    "summary": "Bearish (95%) - not higher, not higher, not support, not support, not support"
-   }
-  },
-  {
-   "id": "5d8d71551a84",
-   "title": "US UMich final December consumer sentiment 56.4 vs 55.7 expected",
-   "pubDate": "2026-12-18T15:00:08+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 15:00:08 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "News"
-   ],
-   "link": "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/",
-   "description": "Prelim was 55.7Final November was 51.5Current conditions 52.9 vs 51.4 expectedExpectations 58.7 vs 58.2 expected1-year inflation 3.5% vs 3.5% prelim5-year inflation 3.2% vs 3.2% prelimThe reading jumped in December in the preliminary print and it's up further in the final revisions. There are plenty of signs of consumer strenght but this is coming off a very low base and I take it more as a political barometer than a spending one.For background, this is the final December reading from the Univer",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for US Dollar (95%) - hawkish Fed or strong US data supports the dollar."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for Crude Oil (95%) - supply concerns or demand growth lifts crude prices."
-     },
-     {
-      "symbol": "BONDS",
-      "name": "US Treasuries",
-      "direction": "neutral",
-      "confidence": 50,
-      "explanation": "Neutral impact on US Treasuries - no clear directional bias."
-     }
-    ],
-    "overall": "bullish",
-    "score": 0.29,
-    "confidence": 95,
-    "summary": "Bullish (95%) - rise, rising, jumped, up, up"
-   }
-  },
-  {
-   "id": "964007f5f654",
-   "title": "If the consumer is struggling, someone forgot to tell Carnival Cruise",
-   "pubDate": "2026-12-18T14:29:08+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 14:29:08 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Stocks"
-   ],
-   "link": "https://investinglive.com/stocks/if-the-consumer-is-struggling-someone-forgot-to-tell-carnival-cruise/",
-   "description": "There are some encouraging signs for the American consumer in today's earnings report from Carnival Corporation.The cruise operator reported fourth-quarter adjusted earnings of $0.24 per share, beating its September guidance by 20% on strong last-minute demand and cost controls. Revenues hit a fourth-quarter record of $6.5 billion and the company hiked its quarterly dividend by 33% to $0.20.What stands out to me though is the commentary on forward bookings.Nearly two-thirds of 2027 is already bo",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "USD",
-      "name": "US Dollar",
-      "direction": "bullish",
-      "confidence": 52,
-      "explanation": "Bullish for US Dollar (52%) - hawkish Fed or strong US data supports the dollar."
-     }
-    ],
-    "overall": "bullish",
-    "score": 1.0,
-    "confidence": 95,
-    "summary": "Bullish (95%) - advance, strong, strong, strength, up"
-   }
-  },
-  {
-   "id": "a2dc75242429",
-   "title": "Bitcoin technicals: Sellers remain in control, with the $40,000 and $50,000 areas defining the broader range",
-   "pubDate": "2026-12-18T14:14:59+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 14:14:59 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Cryptocurrency"
-   ],
-   "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-remain-in-control-with-the-40-000-and-50-000-areas-defining-the-broader-range/",
-   "description": "The daily chart: The broader guardrails are definedThe price of Bitcoin remains within a broader range but has kept a bearish bias in trading this week. Taking a look at the daily chart, there are two swing areas of importance that have done a fairly good job of containing the price action since early December.On the topside, a swing area between $49,048 and $50,519 dates back to 2024. The price broke below that swing area on December 5 and returned to test it on the rebound on December 9, findi",
-   "analysis": {
-    "assets": [],
-    "overall": "bearish",
-    "score": -0.33,
-    "confidence": 95,
-    "summary": "Bearish (95%) - not support, falling, fell, decline, bearish"
-   }
-  },
-  {
-   "id": "7bc78acf0e6a",
-   "title": "All 11 stock market sectors rallied. So why are seven of them still cooling off?",
-   "pubDate": "2026-12-18T14:14:51+00:00",
-   "pubDateDisplay": "Fri, 18 Dec 2026 14:14:51 GMT",
-   "source": "ForexLive",
-   "category": "forex",
-   "categories": [
-    "Stocks"
-   ],
-   "link": "https://investinglive.com/stocks/all-11-stock-market-sectors-rallied-so-why-are-seven-of-them-still-cooling-off/",
-   "description": "Technology is heating up again, with semiconductor ETFs attracting billions of dollars. But the latest US stock market sector rotation reveals a surprisingly different picture for consumer stocks.Every major US stock market sector finished higher on Thursday, December 17, 2026. Yet only one managed to outperform the broader market. Technology!Despite the strength of Thursday\u2019s rally, seven of the 11 sectors remain in the Cooling Off phase of investingLive\u2019s latest sector rotation assessment.Ther",
-   "analysis": {
-    "assets": [
-     {
-      "symbol": "ES",
-      "name": "S&P 500",
-      "direction": "bullish",
-      "confidence": 95,
-      "explanation": "Bullish for S&P 500 (95%) - risk-on sentiment or positive data supports equity indices."
-     },
-     {
-      "symbol": "NQ",
-      "name": "Nasdaq 100",
-      "direction": "bearish",
-      "confidence": 95,
-      "explanation": "Bearish for Nasdaq 100 (95%) - risk-off or economic concerns weigh on equities."
-     },
-     {
-      "symbol": "OIL",
-      "name": "Crude Oil",
-      "direction": "neutral",
-      "confidence": 0,
-      "explanation": "Neutral impact on Crude Oil - no clear directional bias."
-     }
-    ],
-    "overall": "neutral",
-    "score": 0.04,
-    "confidence": 50,
     "summary": "Neutral / mixed signals"
    }
   },
