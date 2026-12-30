@@ -1,19 +1,15 @@
 {
- "generated": "2026-12-30T03:36:45.681395+00:00",
+ "generated": "2026-12-30T11:31:02.766836+00:00",
  "prices": {
   "XAU/USD": {
    "symbol": "XAU/USD",
-   "price": 3561.7,
+   "price": 3555.3,
    "prevClose": 3618.6,
-   "change": -56.9,
-   "changePct": -0.07,
-   "dayHigh": 3567.3,
+   "change": -63.3,
+   "changePct": -0.25,
+   "dayHigh": 3582.9,
    "dayLow": 3541.3,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 3618.6001
-    },
     {
      "date": "2026-12-24",
      "close": 3646.7
@@ -28,54 +24,29 @@
     },
     {
      "date": "2026-12-30",
-     "close": 3561.7
+     "close": 3555.3
     }
    ]
   },
   "XAG/USD": {
    "symbol": "XAG/USD",
-   "price": 41.305,
+   "price": 41.14,
    "prevClose": 41.461,
-   "change": -0.156,
-   "changePct": -0.4,
-   "dayHigh": 41.54,
-   "dayLow": 41.065,
-   "history": [
-    {
-     "date": "2026-12-23",
-     "close": 41.461
-    },
-    {
-     "date": "2026-12-24",
-     "close": 42.424
-    },
-    {
-     "date": "2026-12-28",
-     "close": 41.553
-    },
-    {
-     "date": "2026-12-29",
-     "close": 41.133
-    },
-    {
-     "date": "2026-12-30",
-     "close": 41.305
-    }
-   ]
+   "change": -0.321,
+   "changePct": 0,
+   "dayHigh": null,
+   "dayLow": null,
+   "history": []
   },
   "ES": {
    "symbol": "ES",
-   "price": 7460.75,
+   "price": 7457.5,
    "prevClose": 7441.5,
-   "change": 19.25,
-   "changePct": 0.08,
-   "dayHigh": 7465.0,
+   "change": 16.0,
+   "changePct": 0.03,
+   "dayHigh": 7471.0,
    "dayLow": 7446.5,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 7441.5
-    },
     {
      "date": "2026-12-24",
      "close": 7494.25
@@ -90,23 +61,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 7460.75
+     "close": 7457.5
     }
    ]
   },
   "NQ": {
    "symbol": "NQ",
-   "price": 28074.75,
+   "price": 28111.0,
    "prevClose": 28142.5,
-   "change": -67.75,
-   "changePct": 0.19,
-   "dayHigh": 28120.75,
+   "change": -31.5,
+   "changePct": 0.32,
+   "dayHigh": 28169.5,
    "dayLow": 27973.5,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 28142.5
-    },
     {
      "date": "2026-12-24",
      "close": 28272.5
@@ -121,23 +88,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 28074.75
+     "close": 28111.0
     }
    ]
   },
   "YM": {
    "symbol": "YM",
-   "price": 50832.0,
+   "price": 50812.0,
    "prevClose": 50484.0,
-   "change": 348.0,
-   "changePct": 0.04,
+   "change": 328.0,
+   "changePct": 0.0,
    "dayHigh": 50875.0,
-   "dayLow": 50789.0,
+   "dayLow": 50769.0,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 50484.0
-    },
     {
      "date": "2026-12-24",
      "close": 50880.0
@@ -152,23 +115,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 50832.0
+     "close": 50812.0
     }
    ]
   },
   "NIY": {
    "symbol": "NIY",
-   "price": 61060.0,
+   "price": 61070.0,
    "prevClose": 60945.0,
-   "change": 115.0,
-   "changePct": 0.58,
+   "change": 125.0,
+   "changePct": 0.59,
    "dayHigh": 61320.0,
    "dayLow": 60525.0,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 60945.0
-    },
     {
      "date": "2026-12-24",
      "close": 60735.0
@@ -183,23 +142,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 61060.0
+     "close": 61070.0
     }
    ]
   },
   "AUD/USD": {
    "symbol": "AUD/USD",
-   "price": 0.6487,
+   "price": 0.6475,
    "prevClose": 0.6499,
-   "change": -0.0012,
-   "changePct": -0.03,
+   "change": -0.0024,
+   "changePct": -0.21,
    "dayHigh": 0.65,
-   "dayLow": 0.6485,
+   "dayLow": 0.6471,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 0.6499
-    },
     {
      "date": "2026-12-24",
      "close": 0.6517
@@ -214,23 +169,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 0.6487
+     "close": 0.6475
     }
    ]
   },
   "GBP/USD": {
    "symbol": "GBP/USD",
-   "price": 1.273,
+   "price": 1.2719,
    "prevClose": 1.275,
-   "change": -0.002,
-   "changePct": -0.05,
+   "change": -0.0031,
+   "changePct": -0.13,
    "dayHigh": 1.2743,
-   "dayLow": 1.2728,
+   "dayLow": 1.271,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 1.275
-    },
     {
      "date": "2026-12-24",
      "close": 1.2805
@@ -245,23 +196,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 1.273
+     "close": 1.2719
     }
    ]
   },
   "CAD/USD": {
    "symbol": "CAD/USD",
-   "price": 0.69595,
+   "price": 0.6953,
    "prevClose": 0.69685,
-   "change": -0.0009,
-   "changePct": -0.07,
+   "change": -0.00155,
+   "changePct": -0.17,
    "dayHigh": 0.6966,
-   "dayLow": 0.6959,
+   "dayLow": 0.69515,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 0.6969
-    },
     {
      "date": "2026-12-24",
      "close": 0.6979
@@ -276,23 +223,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 0.6959
+     "close": 0.6953
     }
    ]
   },
   "EUR/USD": {
    "symbol": "EUR/USD",
-   "price": 1.0655,
+   "price": 1.0643,
    "prevClose": 1.0683,
-   "change": -0.0028,
-   "changePct": -0.03,
+   "change": -0.004,
+   "changePct": -0.15,
    "dayHigh": 1.06655,
-   "dayLow": 1.06535,
+   "dayLow": 1.0638,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 1.0683
-    },
     {
      "date": "2026-12-24",
      "close": 1.0719
@@ -307,23 +250,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 1.0655
+     "close": 1.0643
     }
    ]
   },
   "JPY/USD": {
    "symbol": "JPY/USD",
-   "price": 0.006178,
+   "price": 0.006191,
    "prevClose": 0.006191,
-   "change": -1.3e-05,
-   "changePct": -0.03,
-   "dayHigh": 0.006184,
+   "change": 0.0,
+   "changePct": 0.18,
+   "dayHigh": 0.006208,
    "dayLow": 0.006178,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 0.0062
-    },
     {
      "date": "2026-12-24",
      "close": 0.0062
@@ -344,17 +283,13 @@
   },
   "NZD/USD": {
    "symbol": "NZD/USD",
-   "price": 0.53805,
+   "price": 0.5373,
    "prevClose": 0.53905,
-   "change": -0.001,
-   "changePct": 0.07,
+   "change": -0.00175,
+   "changePct": -0.07,
    "dayHigh": 0.53925,
-   "dayLow": 0.53735,
+   "dayLow": 0.5367,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 0.539
-    },
     {
      "date": "2026-12-24",
      "close": 0.5411
@@ -369,23 +304,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 0.538
+     "close": 0.5373
     }
    ]
   },
   "CHF/USD": {
    "symbol": "CHF/USD",
-   "price": 1.163,
+   "price": 1.16315,
    "prevClose": 1.16655,
-   "change": -0.00355,
-   "changePct": 0.06,
+   "change": -0.0034,
+   "changePct": 0.07,
    "dayHigh": 1.1644,
-   "dayLow": 1.16215,
+   "dayLow": 1.16175,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 1.1666
-    },
     {
      "date": "2026-12-24",
      "close": 1.1717
@@ -400,23 +331,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 1.163
+     "close": 1.1631
     }
    ]
   },
   "CL": {
    "symbol": "CL",
-   "price": 78.39,
+   "price": 76.89,
    "prevClose": 81.29,
-   "change": -2.9,
-   "changePct": -0.68,
+   "change": -4.4,
+   "changePct": -2.58,
    "dayHigh": 78.85,
-   "dayLow": 78.16,
+   "dayLow": 76.8,
    "history": [
-    {
-     "date": "2026-12-23",
-     "close": 81.29
-    },
     {
      "date": "2026-12-24",
      "close": 80.93
@@ -431,7 +358,7 @@
     },
     {
      "date": "2026-12-30",
-     "close": 78.39
+     "close": 76.89
     }
    ]
   }
